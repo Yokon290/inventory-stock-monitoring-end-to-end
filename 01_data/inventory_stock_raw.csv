@@ -1,0 +1,731 @@
+record_id,product id,product_name ,Category,sub_category,warehouse,supplier_name,current_stock,reorder_level,unit_cost,unit_price,qty_sold_last_30_days,qty_received_last_30_days,inventory_status,lead_time_days,last_received_date,last_sold_date
+1,SKU-1006,Notebook Pack ,Office Supplies,paper,south hub,GLOBAL TRADERS,255.0,40,$25.68,45.25,56,57,In Stock,21,2025-01-25,Feb 07 2025
+2,SKU-1007,ink cartridge,office supplies,PRINTER,WH-B,GLOBAL TRADERS,56.0,20,35.04,$93.32,54,0,OUT OF STOCK,7 days,Jan 24 2025,2025-10-13 
+3,sku 1006,Notebook  Pack,OfficeSupplies,Paper,WH-B,Nexus Goods,201.0, 30,47.01,96.73,33,39,in-stock,7,21-08-2025,Jul 05 2025
+4,SKU-1011,Desk Lamp ,,Lighting,wh-a,Nexus Goods,160.0,30,29.77,69.52,46,1,OUT OF STOCK,10days,2025-10-21,2025-06-10 
+5,SKU-1001,laptop pro 15,Electronics, Computers ,WH-A,Prime Office,164.0, 30,37.48,$63.75,64,0,low stock,14,2025/11/09,2025/03/01
+6,SKU-1007, Ink Cartridge,OFFICE SUPPLIES,PRINTER,wh-a,Global Traders,252.0,50,38.09,52.71,41,105,low stock,3,01-04-2025,03/19/2025
+7,SKU-1011,Desk Lamp,Furniture,Lighting,North Hub,Acme Supply,116.0,,5.99,$10.53,40,0,Backorder,7 days,Jul 24 2025,2025-07-21
+8,SKU-1007, Ink Cartridge,, Printer ,North Hub,Nexus Goods,203.0,40, 26.67 ,$56.90,,77,In Stock,5,27-06-2025,2025-11-05 
+9,SKU-1009,LED Monitor 24 ,Furniture ,displays,WH-A,GLOBAL TRADERS,0.0,20,45.71,106.28,0,25,Backorder,14,2025-06-02 ,11/26/2025
+10,SKU-1004,OFFICE CHAIR,Furniture,OFFICE, WH-B ,Acme Supply,23.0,,64.24,122.94,116,35,OUT OF STOCK,10days,10-01-2026,2025-01-15
+11,SKU-1008, Water Bottle,LIFESTYLE, Travel ,North Hub,Acme Supply,187.0,75,31.4,75.03,74,22,in-stock,10,2025/02/13,2025/12/05
+12,SKU-1011,Desk Lamp ,FURNITURE,Lighting,WH-C,Acme Supply ,0.0,40,$1.06,2.22,68,112,low stock,,Nov 02 2025,2025-08-31 
+13,SKU-1004,Office  Chair,office supplies,office,wh-a,Acme Supply,141.0,75,24.51,$38.04,121,52,OUT OF STOCK,10days,2025/08/03,03/09/2025
+14,SKU-1011,desk lamp,electronics ,Lighting,south hub,Acme Supply,128.0,,40.05,79.0,50,35,In Stock,10,2025-09-05,2026/02/02
+15,SKU-1009, LED Monitor 24,electronics, Displays , WH-B ,Global Traders,5.0,50, 45.03 ,100.59,51,80,in stock,7,2025-05-13 ,14-10-2025
+16,SKU-1008,water bottle,office supplies, Travel ,WH-B,Prime Office,,50,3.13,7.22,51,95,Backorder,10,2025-02-18,23-07-2025
+17,SKU-1004, Office Chair,electronics , Office ,WH-B,GLOBAL TRADERS,89.0,30,$17.20,22.02,13,13,OUT OF STOCK,7,2025-05-20 ,21-01-2025
+18,SKU-1005,Standing Desk,Furniture , Office , WH-B ,Nexus Goods,95.0,30,11.4,$23.86,107,36,In Stock,10days,Apr 24 2025,2025-02-04 
+19,SKU-1004,OFFICE CHAIR,Furniture,Office,WH-C,Nexus Goods,128.0,60,$63.76,117.37,107,38,in-stock,3,Dec 11 2025,2025/04/02
+20,SKU-1009, LED Monitor 24,Furniture ,Displays, WH-B ,Global Traders,146.0,60, 49.7 ,110.14,48,0,Backorder,7,2025/04/28,06/25/2025
+21,SKU-1001,Laptop Pro 15 ,Furniture ,computers,WH-C,Acme Supply,172.0, 30,$52.89,76.02,69,17,OUT OF STOCK,21,05/18/2025,2025-08-17
+22,SKU-1002,Wireless Mouse,ELECTRONICS, Accessories ,WH-C,Acme Supply,104.0,40,23.18,41.01,44,83,OUT OF STOCK,10,Jan 22 2025,2025-07-21 
+23,SKU-1009,LED Monitor 24,Electronics,Displays, WH-B ,Urban Retail,242.0,,$48.39,N/A,74,65,Backorder,10,2025/01/09,Dec 18 2025
+24,SKU-1009,LED Monitor 24,electronics ,displays,wh-a,Acme Supply ,119.0,,33.49,43.29,31,43,in stock,14,2025/09/27,2025/02/03
+25,SKU-1006, Notebook Pack,Office Supplies, Paper ,south hub,Urban Retail,300.0,60,52.38,113.13,43,30,low stock,3,21-12-2025,2025-06-05 
+26,SKU-1008,water bottle,lifestyle,Travel,WH-C,Prime Office,50.0,20,$42.49,67.94,68,1,in stock,10,02/09/2025,Sep 17 2025
+27,SKU-1001, Laptop Pro 15,Furniture , Computers ,North Hub,Prime Office,158.0,40,23.61,$27.28,104,49,OUT OF STOCK,7,09-09-2025,2025/12/15
+28,SKU-1010,Keyboard,Electronics,ACCESSORIES, WH-B ,Nexus Goods,257.0,30,25.84,44.16,,53,In Stock,14,08-08-2025,01/22/2026
+29,SKU-1009,LED  Monitor  24,electronics , Displays ,North Hub,Acme Supply ,204.0,,$46.32,67.87,11,50,in stock,7,2025/02/11,2025/01/26
+30,SKU-1009,LED Monitor 24 ,Electronics, Displays ,WH-B,Acme Supply,121.0,50 ,26.42,35.29,32,97, Low Stock ,10days,11/26/2025,03/24/2025
+31,SKU-1012, Phone Charger,electronics ,ACCESSORIES,WH-C,Prime Office,88.0,50 ,$18.08,31.52,77,48,OUT OF STOCK,3,09/26/2025,2025-04-18
+32,SKU-1001,Laptop Pro 15,electronics, Computers ,North Hub,GLOBAL TRADERS,113.0,40,50.63,60.75,72,55, Low Stock ,10days,2025/12/30,01/27/2026
+33,SKU-1008,Water  Bottle,electronics ,travel,WH-B,,197.0,30,40.67,81.54,33,34,low stock,3,2025-01-21,2025-01-01
+34,SKU-1008,water bottle,Lifestyle, Travel ,south hub,Prime Office,78.0,60,39.19,$103.32,17,0,low stock,,2025/11/27,2025-05-05 
+35,SKU-1012,Phone Charger,Electronics, Accessories , WH-B ,Acme Supply,127.0,50 ,8.27,14.15,0,56,OUT OF STOCK,,07/22/2025,12-04-2025
+36,SKU-1011, Desk Lamp,Furniture,Lighting,WH-B,Acme Supply,63.0,20,44.92,117.72,36,11,In Stock,7,2025-03-16,2025-07-21
+37,SKU-1007,Ink Cartridge,Furniture , Printer ,WH-A,Acme Supply,20.0,75,24.7,66.12,45,20,In Stock,14,15-08-2025,28-03-2025
+38,SKU-1006,Notebook Pack,office supplies,Paper,wh-a,GLOBAL TRADERS,97.0, 30,4.28,$5.12,55,0,in-stock,7 days,07/30/2025,2025-05-07 
+39,SKU-1012,Phone Charger,Electronics,Accessories, WH-B ,Acme Supply ,104.0,75,48.95,126.42,,96, Low Stock ,5,02-06-2025,2025/01/02
+40,SKU-1003,USB-C Hub ,Electronics, Accessories , WH-B ,Nexus Goods,0.0,50,50.17,$83.19,97,74,in-stock,5,2025-06-13,2025/08/24
+41,SKU-1002, Wireless Mouse,Electronics,Accessories,WH-B,Global Traders,45.0,50 ,43.24,83.13,120,0,low stock,7 days,30-12-2025,2025-08-17 
+42,SKU-1002,Wireless  Mouse,,Accessories,WH-B,Urban Retail,158.0,50 ,$57.25,88.17,30,62,Backorder,5,2025/05/06,17-09-2025
+43,SKU-1006,Notebook Pack,Furniture ,paper, WH-B ,Nexus Goods,34.0,,$18.76,46.76,,50,in-stock,3,18-08-2025,2025-11-05
+44,SKU-1005, Standing Desk,FURNITURE,Office,WH-A,,112.0,30,54.08,79.24,22,41,in stock,5,2025-09-11 ,08-10-2025
+45,SKU-1006,Notebook Pack,office supplies, Paper ,North Hub,Acme Supply,196.0,50,46.22,81.15,8,64,low stock,7 days,2025-07-27,Apr 15 2025
+46,SKU-1006,NOTEBOOK PACK,OFFICE SUPPLIES,Paper,North Hub,Acme Supply,81.0,60,42.71,$59.83,65,81,in stock,10,2025-03-29 ,2025/02/04
+47,SKU-1010,keyboard,office supplies,ACCESSORIES,WH-A,Global Traders,129.0,50,$2.08,5.07,7,66,in stock,,04/04/2025,2025-10-17
+48,SKU-1011, Desk Lamp,,lighting,North Hub,Global Traders,99.0,60,$57.76,124.53,64,22,in stock,21,06/07/2025,2025/10/26
+49,SKU-1007,Ink  Cartridge,OFFICE SUPPLIES,Printer,wh-a,Urban Retail,,75,18.85,24.36,0,106,In Stock,3,Aug 15 2025,2025/09/16
+50,SKU-1003,USB-C HUB,electronics ,accessories,wh-a,GLOBAL TRADERS,0.0, 30,47.73,76.19,87,49,low stock,5,26-03-2025,Dec 18 2025
+51,SKU-1007,Ink Cartridge,Office Supplies,PRINTER,North Hub,Nexus Goods,0.0,40,55.3,118.16,4,4,low stock,14,2025-05-23,14-12-2025
+52,SKU-1006,NOTEBOOK PACK,electronics ,PAPER,south hub,Global Traders,91.0,75,50.77,118.56,65,69,Backorder,3,2025/13/05,2025-04-28 
+53,SKU-1003,USB-C HUB,electronics,ACCESSORIES,WH-A,Acme Supply,, 30,31.56,47.41,15,35,In Stock,21,01-12-2025,Jan 24 2025
+54,SKU-1003,USB-C HUB,, Accessories ,,Acme Supply,167.0,60,29.0,$51.42,71,27,in-stock,,May 16 2025,2025-01-06
+55,SKU-1003,USB-C Hub ,ELECTRONICS,ACCESSORIES,wh-a,Urban Retail,72.0,50 ,$35.78,N/A,48,62,Backorder,7 days,2025-11-08 ,2025/11/26
+56,SKU-1004,Office  Chair,Furniture,OFFICE,,Acme Supply,134.0,30,69.81,108.57,47,38,Backorder,14,26-11-2025,20-01-2025
+57,SKU-1012, Phone Charger  ,, Accessories ,WH-C,Prime Office,36.0,50,35.46,92.7,78,22, Low Stock ,10,2025-06-17 ,04/09/2025
+58,SKU-1001,Laptop Pro 15,ELECTRONICS,Computers,wh-a,Global Traders,116.0,30,49.37,$64.94,50,29,In Stock,3,Mar 24 2025,26-06-2025
+59,SKU-1007,Ink  Cartridge,electronics , Printer ,WH-A,Acme Supply,197.0,30,$36.94,$56.60,68,80,in-stock,5,2025-04-15 ,02/27/2025
+60,sku 1006,Notebook Pack,office supplies,Paper,WH-A,Acme Supply ,,,28.06,52.98,36,53,in-stock,7 days,2025-05-28,Nov 13 2025
+61,SKU-1008,WATER BOTTLE,LIFESTYLE,TRAVEL,WH-C,Urban Retail,109.0,30,3.0,5.74,99,45,in-stock,,2025-04-05 ,2025-09-11
+62,SKU-1012, Phone Charger,ELECTRONICS, Accessories ,WH-B,Nexus Goods,178.0,30,11.54,20.82,100,27,OUT OF STOCK,14,Nov 27 2025,2025-01-13 
+63,SKU-1012,phone charger,Furniture , Accessories ,WH-C,GLOBAL TRADERS,111.0,75,6.97,9.85,49,38, Low Stock ,10,2025-08-13 ,Dec 19 2025
+64,SKU-1004, Office Chair,FURNITURE,office,wh-a,Global Traders,105.0,60,43.77,116.49,,74,In Stock,10,2026-01-09 ,2025-02-22
+65,SKU-1011,Desk  Lamp,Furniture, Lighting ,wh-a,Urban Retail,82.0,60,15.08,28.17,54,63,in stock,3,2025-03-14 ,2025-05-12 
+66,SKU-1007, Ink  Cartridge  ,OFFICE SUPPLIES,PRINTER,WH-B,Prime Office,219.0,75,51.28,$79.62,0,56,in-stock,7 days,2025/12/25,Feb 20 2025
+67,SKU-1002,WIRELESS MOUSE,electronics, Accessories , WH-B ,Acme Supply ,236.0,20,36.25,55.8,36,54,low stock,,22-04-2025,Mar 24 2025
+68,SKU-1012,Phone Charger,office supplies, Accessories ,North Hub,Prime Office,79.0,75,47.78,102.16,54,86,In Stock,3,10-05-2025,2025-05-21 
+69,SKU-1002,Wireless  Mouse,office supplies, Accessories , WH-B ,Global Traders,159.0,50,20.52,38.52,76,73,low stock,21,2025/10/15,05-01-2026
+70,sku 1012,Phone Charger ,electronics,ACCESSORIES,North Hub,,74.0,60,$26.48,45.14,0,72,in stock,7 days,2025-12-02,Jun 04 2025
+71,SKU-1002, Wireless Mouse,Furniture ,accessories, WH-B ,Global Traders,72.0,60,7.45,11.45,0,38,low stock,7,2025-02-21 ,Oct 24 2025
+72,SKU-1004, Office Chair,Furniture,office,south hub,Acme Supply,180.0,,33.22,42.25,71,11,In Stock,14,2025-08-13 ,2025/12/10
+73,SKU-1008,Water  Bottle,Furniture ,Travel,wh-a,Prime Office,12.0,60,$52.71,$129.29,72,44,In Stock,7,2025-07-11 ,07-08-2025
+74,SKU-1003,USB-C Hub ,Electronics,ACCESSORIES,North Hub,Nexus Goods,222.0,75,15.98,20.72,40,75,in-stock,,04-12-2025,07-07-2025
+75,SKU-1002,Wireless Mouse,office supplies, Accessories ,south hub,Global Traders,267.0,75, 35.17 ,50.93,113,26,Backorder,5,01/01/2026,2025/06/03
+76,SKU-1012,Phone Charger,ELECTRONICS,Accessories,wh-a,Prime Office,146.0,30, 31.52 ,46.63,0,52,in-stock,7,12/08/2025,21-11-2025
+77,SKU-1001, Laptop Pro 15,electronics,Computers, WH-B ,GLOBAL TRADERS,194.0, 30,32.03,65.01,52,86,in stock,7 days,01/21/2025,2025/03/02
+78,SKU-1001,Laptop Pro 15,electronics ,computers,WH-A,GLOBAL TRADERS,20.0,30,5.05,13.53,32,9,low stock,10days,2025-02-15 ,2025-04-22 
+79,SKU-1005, Standing Desk,electronics ,OFFICE,wh-a,Acme Supply,227.0,20,41.19,93.16,24,26,Backorder,5,2025-01-06,01-02-2025
+80,SKU-1011,DESK LAMP,Furniture ,LIGHTING, WH-B ,Prime Office,,40,22.8,48.47,28,54,in-stock,10days,Aug 02 2025,02-09-2025
+81,SKU-1004,OFFICE CHAIR,Furniture,OFFICE,WH-B,GLOBAL TRADERS,171.0,50 ,39.43,69.02,23,10,in-stock,10days,2025-07-12,05-11-2025
+82,SKU-1011,desk lamp,Furniture,LIGHTING,North Hub,Urban Retail,167.0, 30,33.92,57.24,0,80,in-stock,7 days,13-02-2025,Oct 04 2025
+83,SKU-1010,keyboard,Electronics,accessories,south hub,Prime Office,182.0,,$30.18,76.66,45,51, Low Stock ,10,Sep 25 2025,Jun 14 2025
+84,SKU-1006,Notebook Pack ,Office Supplies,Paper,WH-A,Urban Retail,65.0, 30,$8.03,19.03,66,1,OUT OF STOCK,14,2025/03/21,Jun 11 2025
+85,SKU-1003,USB-C Hub,Electronics,ACCESSORIES,North Hub,Global Traders,151.0,60,6.18,15.19,51,40,In Stock,3,2025-06-23,Apr 13 2025
+86,SKU-1011,desk lamp,Furniture,LIGHTING,WH-B,Nexus Goods,262.0,, 13.71 ,24.12,5,25,Backorder,10,2025-08-18,23-03-2025
+87,SKU-1004,OFFICE CHAIR,electronics , Office ,WH-A,Acme Supply ,30.0,60,$23.20,47.89,69,68,in stock,21,08/14/2025,01/24/2026
+88,SKU-1002,Wireless  Mouse,electronics, Accessories ,WH-A,Prime Office,252.0,75,20.27,51.23,147,104,in stock,3,13-03-2025,02/03/2026
+89,SKU-1007,ink cartridge,electronics , Printer , WH-B ,Urban Retail,103.0,50 ,$10.83,16.6,52,47,OUT OF STOCK,21,01/14/2025,May 19 2025
+90,SKU-1004, Office Chair,FURNITURE,Office,WH-A,Global Traders,0.0,75,36.48,$66.38,47,21,in stock,14,2025-05-14 ,2025-05-03
+91,SKU-1006,notebook pack,OfficeSupplies,paper,south hub,Nexus Goods,170.0,50 , 55.11 ,$66.84,37,51,low stock,7,Jul 29 2025,2025-04-22 
+92,SKU-1004,Office Chair ,Furniture ,OFFICE, WH-B ,Prime Office,67.0,20,19.27,24.12,57,60,Backorder,3,2026/01/11,2025/09/24
+93,SKU-1010,KEYBOARD,office supplies,Accessories,WH-A,Acme Supply,74.0,20, 9.27 ,15.78,75,0,OUT OF STOCK,10,2025-08-17,Sep 22 2025
+94,SKU-1009,LED Monitor 24 ,Electronics, Displays ,WH-C,Global Traders,129.0,20,$70.58,83.29,54,9,In Stock,10days,2025-12-24,14-01-2026
+95,SKU-1010,keyboard,Electronics, Accessories ,North Hub,Urban Retail,3.0,50,58.41,145.13,54,61,Backorder,7 days,2025-03-17,09-12-2025
+96,SKU-1007,Ink  Cartridge,Office Supplies,PRINTER,WH-C,Acme Supply ,194.0,,$34.02,$41.95,44,16,low stock,7 days,22-09-2025,2025/03/17
+97,SKU-1001,Laptop  Pro  15,Electronics,Computers,wh-a,Nexus Goods,0.0,20,4.64,5.58,52,39, Low Stock ,14,25-11-2025,2025-11-14
+98,SKU-1008,Water Bottle ,electronics ,TRAVEL,WH-B,Urban Retail,152.0,, 32.47 ,84.24,60,68,OUT OF STOCK,7 days,Aug 14 2025,2025-03-05 
+99,SKU-1008,Water Bottle ,office supplies,Travel,,Global Traders,49.0,60,29.26,35.05,0,74, Low Stock ,7 days,20-06-2025,2025/04/24
+100,SKU-1006,Notebook Pack ,OfficeSupplies,paper,North Hub,GLOBAL TRADERS,123.0, 30,44.8,$97.19,108,77,OUT OF STOCK,5,09/22/2025,Jul 18 2025
+101,SKU-1005, Standing Desk,office supplies,office, WH-B ,Prime Office,115.0,40,50.75,90.85,4,58, Low Stock ,5,2025/02/22,2025/01/03
+102,SKU-1001, Laptop Pro 15,office supplies,computers,,Urban Retail,131.0, 30,$2.63,4.58,101,23,in-stock,7,Jun 03 2025,04/05/2025
+103,SKU-1008,Water  Bottle,office supplies, Travel ,North Hub,Urban Retail,174.0,60, 26.6 ,68.53,89,84, Low Stock ,,2025-06-09,2025-10-03 
+104,SKU-1004, Office  Chair  ,furniture,office,south hub,Urban Retail,53.0,50 ,4.39,$8.36,50,70,OUT OF STOCK,,14-08-2025,Jan 28 2026
+105,SKU-1011,Desk Lamp,furniture,LIGHTING,WH-B,Urban Retail,,40,22.73,44.6,72,0,in stock,7,2025-09-19,2025-04-17
+106,SKU-1004,Office Chair ,FURNITURE,office, WH-B ,Nexus Goods,66.0,40,7.32,$14.07,65,22,Backorder,,2025/13/05,2025-10-18
+107,SKU-1011,DESK LAMP,FURNITURE,Lighting,wh-a,Global Traders,30.0,20, 27.92 ,61.73,3,44,low stock,21,24-10-2025,06/15/2025
+108,sku 1010,Keyboard,,ACCESSORIES, WH-B ,Urban Retail,65.0,50,27.45,42.18,29,72,low stock,21,2025-01-23,03/23/2025
+109,sku 1004,Office Chair ,Furniture ,Office,WH-A,Global Traders,111.0,30,45.49,64.54,71,20,OUT OF STOCK,7 days,2025-07-03,2025/07/14
+110,SKU-1011,DESK LAMP,FURNITURE, Lighting ,WH-B,Acme Supply ,165.0,20,41.98,70.49,65,33,In Stock,10,03/21/2025,2025-05-04 
+111,sku 1011,desk lamp,office supplies,lighting,south hub,Prime Office,85.0,40,$50.71,132.37,,20,OUT OF STOCK,,2025-05-14,Nov 02 2025
+112,SKU-1012,Phone Charger ,Furniture ,ACCESSORIES,wh-a,Global Traders,162.0,30,27.67,$61.61,82,58,In Stock,5,29-04-2025,06/14/2025
+113,SKU-1003, USB-C Hub,Electronics, Accessories ,wh-a,GLOBAL TRADERS,204.0,60,20.9,29.75,33,15,Backorder,21,07/07/2025,14-12-2025
+114,SKU-1004,Office Chair ,Furniture, Office ,WH-C,Urban Retail,111.0,60,20.52,28.57,32,65,Backorder,7,14-01-2026,2025-01-21
+115,SKU-1004, Office Chair,office supplies,office,WH-C,GLOBAL TRADERS,272.0,30, 21.48 ,25.94,44,54,Backorder,5,13-06-2025,2025-04-18 
+116,SKU-1011,DESK LAMP,FURNITURE,lighting,WH-B,GLOBAL TRADERS,120.0,,28.1,69.19,7,16,In Stock,,2025-03-07,09/08/2025
+117,SKU-1004,office chair,FURNITURE,office,wh-a,Global Traders,177.0,50,56.52,65.51,58,19,OUT OF STOCK,14,12/21/2025,2025-08-16 
+118,SKU-1006, Notebook Pack,office supplies,paper,WH-B,Nexus Goods,127.0, 30,30.2,44.39,74,48,In Stock,14,2025/13/05,2025-05-24
+119,SKU-1002,WIRELESS MOUSE,electronics,ACCESSORIES,south hub,GLOBAL TRADERS,70.0, 30,38.81,N/A,13,69,OUT OF STOCK,3,09/08/2025,2025-04-08
+120,SKU-1011,desk lamp,Furniture ,LIGHTING,south hub,Acme Supply ,214.0,40,11.43,14.95,69,15,OUT OF STOCK,7 days,04-01-2026,06/08/2025
+121,SKU-1004,office chair,Furniture,office,south hub,Nexus Goods,205.0, 30,$53.08,95.84,,74, Low Stock ,5,2026-01-10,2025/03/22
+122,SKU-1003, USB-C Hub,Electronics,accessories,North Hub,Acme Supply ,85.0,60,22.14,27.93,35,40,OUT OF STOCK,5,Jan 29 2025,2025-09-21 
+123,SKU-1003,USB-C Hub ,electronics , Accessories , WH-B ,GLOBAL TRADERS,94.0,50 ,38.09,N/A,33,67,In Stock,21,14-11-2025,Feb 11 2025
+124,SKU-1006, Notebook Pack,electronics ,Paper,WH-B,Urban Retail,201.0,,25.08,$51.42,5,66, Low Stock ,10days,2025-08-02 ,2025-07-04
+125,SKU-1008, Water Bottle,lifestyle, Travel ,south hub,Acme Supply ,211.0,50,$31.74,63.13,9,53, Low Stock ,5,2025-12-23,2025-02-27 
+126,SKU-1010,keyboard,Electronics,ACCESSORIES,south hub,GLOBAL TRADERS,241.0, 30,$2.53,5.95,71,35,In Stock,7 days,2025/03/12,11-07-2025
+127,SKU-1012,Phone Charger,Electronics,ACCESSORIES,wh-a,Acme Supply ,51.0,75,44.96,63.41,9,53,In Stock,14,Jun 24 2025,26-01-2026
+128,sku 1004,Office Chair,furniture,OFFICE, WH-B ,Acme Supply,225.0, 30,38.53,45.58,24,0,In Stock,10days,2025/10/25,08/14/2025
+129,SKU-1003, USB-C Hub,ELECTRONICS, Accessories ,WH-B,Acme Supply,17.0, 30,1.82,3.51,110,37, Low Stock ,7 days,17-01-2025,Jan 19 2025
+130,SKU-1010,KEYBOARD,Electronics,Accessories,WH-C,Acme Supply,36.0, 30,9.04,15.83,17,34, Low Stock ,10days,2025-07-01 ,2025-06-10 
+131,SKU-1003,USB-C HUB,electronics ,accessories,North Hub,GLOBAL TRADERS,17.0,20,68.53,176.01,28,21,Backorder,5,18-02-2025,2025-04-13 
+132,SKU-1011,DESK LAMP,FURNITURE,lighting,WH-B,Nexus Goods,144.0,75,64.01,161.28,101,30,in-stock,10,2025/09/04,Sep 15 2025
+133,SKU-1011,Desk Lamp ,Furniture , Lighting ,south hub,Acme Supply,140.0,75,37.99,48.02,73,52,low stock,14,2025-04-08,2025/10/26
+134,SKU-1001,Laptop  Pro  15,electronics,computers,,Urban Retail,44.0,50, 9.8 ,$11.99,61,9,in-stock,,2025-08-18,2025-04-13
+135,SKU-1001,Laptop  Pro  15,, Computers , WH-B ,Nexus Goods,229.0,75,35.8,$92.38,19,35,Backorder,3,2025/04/19,2025-06-14
+136,SKU-1001,laptop pro 15,electronics,Computers,south hub,Prime Office,79.0,75,$32.38,$65.55,88,1,Backorder,21,2025-06-10,29-01-2025
+137,SKU-1006,Notebook  Pack,,PAPER, WH-B ,Prime Office,0.0,50,41.76,95.99,48,49,In Stock,14,May 13 2025,2025/12/31
+138,SKU-1001,LAPTOP PRO 15,Furniture ,computers,south hub,Global Traders,155.0,40,31.38,42.03,82,18,in-stock,7,Oct 06 2025,2025-09-14
+139,SKU-1007,Ink  Cartridge,office supplies,PRINTER,wh-a,Acme Supply ,125.0, 30,$18.38,27.18,15,63,In Stock,5,2025/01/14,2025-02-25 
+140,SKU-1007,INK CARTRIDGE,OFFICE SUPPLIES,PRINTER, WH-B ,Urban Retail,165.0,60,3.84,6.19,15,53,low stock,10days,09/13/2025,21-04-2025
+141,SKU-1006,Notebook  Pack,Office Supplies,Paper, WH-B ,Prime Office,205.0,20,$21.68,51.14,48,2,low stock,14,13-08-2025,04/04/2025
+142,SKU-1011,Desk Lamp,FURNITURE,lighting,WH-B,Global Traders,320.0,50 ,44.5,112.01,86,64,in-stock,3,17-01-2025,2025-10-27
+143,sku 1003,USB-C HUB,Electronics,accessories, WH-B ,Nexus Goods,194.0,,47.16,$90.84,43,67,in stock,5,27-02-2025,29-09-2025
+144,SKU-1012,Phone  Charger,electronics , Accessories ,WH-C,Urban Retail,126.0,20,60.93,131.75,29,28,Backorder,7 days,2025/10/06,2025/05/25
+145,SKU-1012,Phone  Charger,Electronics, Accessories ,WH-A,Acme Supply,172.0,50 ,60.59,N/A,60,23,in-stock,3,12-04-2025,2025/12/06
+146,SKU-1004,Office Chair,Furniture,OFFICE,WH-C,Urban Retail,110.0,50 ,25.04,42.58,121,71, Low Stock ,21,Feb 02 2025,2025/07/21
+147,SKU-1006,NOTEBOOK PACK,office supplies,PAPER,WH-B,Prime Office,221.0,50,41.03,$90.03,35,80,Backorder,3,03/20/2025,2025-12-05 
+148,SKU-1007,Ink Cartridge ,OFFICE SUPPLIES,Printer,wh-a,Prime Office,,60,46.64,125.71,54,77,in stock,7,22-12-2025,Feb 27 2025
+149,SKU-1012,Phone Charger,,Accessories,WH-C,Global Traders,90.0,,50.29,79.24,30,15,in-stock,10days,15-06-2025,2025-05-11
+150,SKU-1005,Standing Desk,Furniture,OFFICE,WH-B,Urban Retail,165.0,75, 41.76 ,63.47,121,36,in-stock,21,2025/10/24,2025/03/08
+151,SKU-1007,Ink Cartridge ,Office Supplies,printer,North Hub,Prime Office,121.0,50 ,12.2,$32.84,0,0,in stock,7,2025-04-01 ,03-02-2025
+152,SKU-1002,Wireless  Mouse,Furniture , Accessories ,WH-A,,157.0, 30,11.47,14.76,94,87,in-stock,10,04/21/2025,2025/10/16
+153,SKU-1005,Standing Desk ,office supplies, Office ,wh-a,Nexus Goods,97.0,,68.17,106.12,62,78,in-stock,14,2025/06/10,Jul 16 2025
+154,SKU-1010,Keyboard,Furniture ,Accessories,wh-a,Prime Office,101.0,40,54.18,93.02,21,63, Low Stock ,3,24-06-2025,04/13/2025
+155,SKU-1008,Water Bottle,LIFESTYLE,Travel, WH-B ,Prime Office,83.0,50,32.39,$81.33,77,50,Backorder,5,2025-01-30 ,Apr 03 2025
+156,SKU-1003,usb-c hub,electronics,Accessories,WH-A,Urban Retail,114.0,40,49.56,116.72,83,3,in stock,5,2026-01-02 ,2025/04/16
+157,SKU-1010,keyboard,ELECTRONICS,accessories,WH-C,Nexus Goods,164.0,75, 48.42 ,108.74,28,56,OUT OF STOCK,,01/04/2026,2025-03-20 
+158,SKU-1006, Notebook Pack,Furniture ,Paper,south hub,Urban Retail,14.0,30,63.79,138.37,46,42,In Stock,14,2025/04/18,02-12-2025
+159,SKU-1004,Office  Chair,electronics ,Office,WH-C,Acme Supply,215.0,60,$32.15,38.59,75,13,low stock,7,03-11-2025,2025-02-21 
+160,SKU-1002, Wireless Mouse,ELECTRONICS, Accessories ,WH-A,Acme Supply,74.0,40,7.15,14.82,47,75, Low Stock ,5,08/25/2025,19-01-2025
+161,SKU-1002,Wireless Mouse,Furniture , Accessories ,WH-C,Prime Office,137.0,30,52.69,$132.39,19,18, Low Stock ,,01-03-2025,20-03-2025
+162,SKU-1004, Office  Chair  ,Furniture,Office, WH-B ,GLOBAL TRADERS,82.0,30,46.45,54.51,67,44,Backorder,10,2025/01/28,Sep 08 2025
+163,SKU-1009,LED Monitor 24 ,ELECTRONICS,DISPLAYS,WH-A,Nexus Goods,169.0,20,31.97,77.47,54,84,In Stock,10,2025-02-07,03-11-2025
+164,SKU-1003,USB-C Hub,,Accessories,wh-a,Global Traders,73.0,75,38.65,90.59,111,48,OUT OF STOCK,5,2025-04-15 ,2025-04-12
+165,SKU-1003,USB-C Hub,,accessories, WH-B ,Nexus Goods,176.0, 30,22.87,50.15,123,0,Backorder,14,12-09-2025,2025-03-11 
+166,SKU-1004, Office Chair,office supplies,OFFICE,North Hub,,29.0,50,13.92,$20.28,111,55, Low Stock ,3,2025-08-23 ,2025-10-15 
+167,SKU-1001,laptop pro 15,Furniture ,computers,south hub,Prime Office,99.0,30,$9.36,23.5,67,48,OUT OF STOCK,10days,2025-09-01,03-08-2025
+168,SKU-1004,office chair,Furniture,OFFICE,WH-C,Nexus Goods,64.0,20,5.17,8.96,16,51,low stock,21,2025/04/05,19-07-2025
+169,SKU-1001,Laptop  Pro  15,Furniture ,Computers, WH-B ,Urban Retail,144.0,40,36.46,47.79,49,0,Backorder,14,05/06/2025,21-08-2025
+170,SKU-1011,Desk  Lamp,Furniture,Lighting,North Hub,Acme Supply ,123.0,50 ,14.35,$37.36,56,58,in stock,21,2025/12/13,2025/01/31
+171,SKU-1001,Laptop  Pro  15,electronics ,computers,WH-A,Urban Retail,65.0,60,14.54,19.98,89,55,in stock,7,2025-10-28 ,2025-10-23
+172,SKU-1003,usb-c hub,electronics ,accessories,WH-B,Global Traders,69.0, 30,25.01,60.78,53,63, Low Stock ,3,30-09-2025,2025-06-27 
+173,SKU-1005,Standing Desk ,office supplies,office,WH-A,Nexus Goods,209.0,75,21.44,$37.75,32,31,low stock,10days,Jul 17 2025,2025/08/30
+174,SKU-1005,STANDING DESK,Furniture ,OFFICE, WH-B ,Urban Retail,187.0,30,11.51,17.87,51,17,Backorder,14,Jan 07 2025,2025-01-22 
+175,SKU-1012, Phone Charger,Furniture ,ACCESSORIES,WH-C,GLOBAL TRADERS,141.0,30,3.91,$9.19,68,30,in stock,7 days,2025-07-21 ,Jan 16 2026
+176,SKU-1001,laptop pro 15,Electronics,computers,wh-a,Urban Retail,102.0,50,45.52,93.12,95,0,OUT OF STOCK,7,2025-07-26 ,2025/04/20
+177,sku 1010,KEYBOARD,Electronics,Accessories,WH-A,Nexus Goods,200.0,,$46.16,72.62,44,87,OUT OF STOCK,5,2025/04/20,2025-04-25 
+178,SKU-1009,LED Monitor 24 ,Electronics,displays,WH-C,Acme Supply ,135.0, 30,60.87,80.43,34,18,OUT OF STOCK,,Apr 25 2025,May 31 2025
+179,SKU-1005,Standing  Desk,Furniture,OFFICE,south hub,Urban Retail,217.0,30,78.29,161.01,77,71,in stock,10,2025/07/24,Jul 19 2025
+180,SKU-1007,ink cartridge,OfficeSupplies,PRINTER,,Acme Supply ,82.0,40,8.5,13.5,47,90,In Stock,10days,2025-04-10,2025-02-09 
+181,SKU-1011,DESK LAMP,electronics ,Lighting,south hub,Global Traders,0.0,,$25.09,$39.11,0,48,Backorder,21,01-07-2025,2025/11/18
+182,SKU-1008,Water Bottle ,electronics , Travel , WH-B ,Prime Office,189.0, 30,10.15,$27.26,40,84,low stock,5,06/22/2025,2025-06-13 
+183,SKU-1007,Ink Cartridge,Office Supplies,Printer,south hub,,112.0,40, 10.22 ,13.94,8,0, Low Stock ,7 days,2025-02-26,20-04-2025
+184,SKU-1006,Notebook Pack ,,Paper,WH-B,Global Traders,181.0,50 ,20.08,50.5,91,71,in stock,10days,2025-02-20 ,2025-10-30 
+185,SKU-1008,Water  Bottle,Lifestyle,travel,North Hub,Acme Supply,67.0,50 ,$24.44,30.48,82,49, Low Stock ,10,2025-05-03,2025/04/28
+186,SKU-1007,ink cartridge,OFFICE SUPPLIES,printer, WH-B ,Prime Office,141.0,60,2.06,N/A,86,18,In Stock,5,2025/08/28,2025-01-10
+187,SKU-1009,LED  Monitor  24,Electronics,displays,WH-C,Urban Retail,0.0,30,$22.66,50.85,69,107,in stock,7 days,2025/12/05,10/07/2025
+188,SKU-1006,NOTEBOOK PACK,electronics ,paper,WH-C,Acme Supply,90.0,30,8.4,10.8,129,49,OUT OF STOCK,14,2025-05-03,2025-02-21
+189,SKU-1010,Keyboard,Electronics,accessories,,GLOBAL TRADERS,99.0,50,13.48,34.65,19,89,In Stock,3,11-01-2026,2026/01/21
+190,SKU-1003,USB-C Hub ,Electronics,ACCESSORIES,WH-B,GLOBAL TRADERS,98.0, 30,24.24,56.52,37,92,In Stock,7 days,06/16/2025,21-05-2025
+191,SKU-1009,led monitor 24,office supplies,Displays,WH-A,Urban Retail,72.0,30,47.56,125.88,64,52,Backorder,,2025-03-24 ,19-04-2025
+192,SKU-1005,Standing  Desk,electronics ,office,wh-a,Acme Supply,49.0,50 ,48.17,N/A,111,43,in-stock,10,2025-05-12,2025-01-15 
+193,SKU-1012, Phone Charger,ELECTRONICS, Accessories ,WH-C,Acme Supply,46.0,60,9.17,23.63,61,36,OUT OF STOCK,7 days,19-08-2025,04/02/2025
+194,SKU-1001,Laptop  Pro  15,electronics ,computers,wh-a,GLOBAL TRADERS,111.0,50,$35.24,44.49,3,68,Backorder,14,2025-02-15,2025/03/22
+195,SKU-1006,NOTEBOOK PACK,Furniture ,paper, WH-B ,Nexus Goods,138.0,75, 33.51 ,66.7,63,72,Backorder,14,01-04-2025,2025/03/12
+196,SKU-1008,water bottle,electronics ,Travel,North Hub,Acme Supply ,124.0,60,18.0,$44.96,95,32,in-stock,21,Jan 26 2025,2025-02-20 
+197,SKU-1004,Office Chair,Furniture, Office ,WH-C,Global Traders,61.0,30,3.76,5.87,55,13, Low Stock ,3,2025/08/16,2025-08-29
+198,SKU-1008,Water  Bottle,Furniture ,Travel,WH-A,Global Traders,78.0,60,43.99,82.53,56,75,in-stock,10days,2025/08/24,2026/01/10
+199,SKU-1001,laptop pro 15,office supplies,COMPUTERS,WH-B,Urban Retail,144.0,,26.92,58.01,43,29,Backorder,21,09/13/2025,2025-12-07 
+200,SKU-1003,USB-C  Hub,ELECTRONICS,Accessories,WH-A,Global Traders,171.0,50,35.43,$57.46,40,70,in stock,3,10-06-2025,Oct 26 2025
+201,SKU-1005,Standing  Desk,Furniture,OFFICE,WH-B,Prime Office,127.0, 30,25.69,40.33,2,58,OUT OF STOCK,7 days,14-06-2025,Jan 17 2025
+202,SKU-1003,usb-c hub,office supplies,accessories, WH-B ,Nexus Goods,139.0,40,$36.03,97.2,39,19,In Stock,7,11-03-2025,Oct 25 2025
+203,SKU-1002, Wireless Mouse,electronics, Accessories ,WH-B,GLOBAL TRADERS,101.0,20,39.63,101.1,50,40,in-stock,7,2025-02-06,2025/05/28
+204,SKU-1002,WIRELESS MOUSE,electronics ,Accessories,wh-a,Nexus Goods,82.0,60, 41.78 ,84.98,63,22,low stock,7 days,03-04-2025,2025-12-21
+205,SKU-1004,OFFICE CHAIR,Furniture , Office ,North Hub,Prime Office,,50 ,50.83,$65.46,83,41,low stock,10,04/17/2025,2025-10-05 
+206,SKU-1010,KEYBOARD,ELECTRONICS, Accessories ,WH-C,Nexus Goods,104.0, 30,11.82,30.86,81,0,Backorder,7 days,2025-10-23,2025-10-05 
+207,SKU-1005,standing desk,Furniture, Office , WH-B ,Prime Office,88.0,60,28.2,$39.57,84,44,Backorder,3,2025-02-03,11/04/2025
+208,SKU-1001,Laptop Pro 15 ,Furniture ,COMPUTERS,North Hub,Global Traders,42.0,30,6.46,8.25,29,48,OUT OF STOCK,5,2025-02-15,12-04-2025
+209,SKU-1006,Notebook  Pack,office supplies, Paper , WH-B ,Urban Retail,124.0,, 31.05 ,59.38,31,38,In Stock,7,2025/04/07,2025-11-06
+210,SKU-1011,Desk  Lamp,,lighting,south hub,Global Traders,199.0, 30,12.99,N/A,56,93,low stock,5,2025-03-12,2025-01-07
+211,sku 1003, USB-C Hub,Furniture ,ACCESSORIES,WH-B,Global Traders,164.0,50,25.88,69.32,78,22,In Stock,10,06-12-2025,2025-05-14
+212,SKU-1006,Notebook Pack ,electronics ,Paper,WH-C,GLOBAL TRADERS,120.0,30,$66.08,$156.40,121,0,Backorder,10days,2026/01/03,2025/09/24
+213,SKU-1012,Phone Charger,electronics ,accessories,WH-A,Urban Retail,176.0,75,$73.97,146.4,35,52,In Stock,10days,01/07/2026,2025-06-11
+214,SKU-1002,Wireless  Mouse,ELECTRONICS,Accessories,WH-A,Acme Supply ,240.0,40,25.15,44.28,70,43,In Stock,14,2025/02/18,01/02/2026
+215,SKU-1009,LED Monitor 24 ,electronics , Displays ,North Hub,Prime Office,0.0,30,41.92,54.17,,72,low stock,7,2026/01/15,2026-01-04
+216,SKU-1010,Keyboard,office supplies,Accessories,WH-C,GLOBAL TRADERS,287.0,75,48.68,79.63,42,58,Backorder,10,09-01-2026,Jan 17 2026
+217,SKU-1005,Standing  Desk,office supplies,office,WH-A,Nexus Goods,136.0,75,55.46,$116.89,4,10,low stock,3,2025-07-21 ,07/13/2025
+218,SKU-1009,led monitor 24,Electronics, Displays ,,GLOBAL TRADERS,0.0,75,47.14,103.23,54,25,in-stock,21,01/29/2025,2025-06-26 
+219,SKU-1002,WIRELESS MOUSE,, Accessories ,North Hub,GLOBAL TRADERS,61.0,30,23.56,45.28,22,35,Backorder,7 days,27-01-2025,2025-04-12 
+220,SKU-1002,Wireless Mouse ,Furniture ,Accessories,WH-B,Global Traders,80.0, 30,62.8,115.65,66,20,low stock,21,2025-01-07,2025-12-07 
+221,SKU-1012, Phone Charger,Electronics,ACCESSORIES,North Hub,Global Traders,73.0,20,58.98,87.85,70,53,Backorder,5,2025/13/05,Aug 10 2025
+222,SKU-1001,Laptop Pro 15 ,Electronics,computers,WH-A,Nexus Goods,177.0,,66.72,167.63,12,22,In Stock,10,2025-02-27 ,2025/10/19
+223,SKU-1008,Water Bottle ,electronics ,travel,WH-B,Acme Supply ,0.0,20,44.9,58.06,41,24,Backorder,10,01/03/2025,Jun 24 2025
+224,SKU-1009,LED Monitor 24 ,office supplies,displays,WH-A,GLOBAL TRADERS,59.0,20,48.83,$93.12,50,29,in-stock,5,Jan 01 2025,15-08-2025
+225,SKU-1005,Standing Desk,electronics ,office,WH-B,Global Traders,220.0,40,14.08,30.05,10,122, Low Stock ,21,2025/08/17,13-02-2025
+226,SKU-1002,Wireless  Mouse,ELECTRONICS, Accessories ,WH-C,Nexus Goods,90.0,50 ,24.13,$31.51,29,40,Backorder,7 days,2026-01-11 ,2025/08/06
+227,SKU-1011,DESK LAMP,Furniture,LIGHTING,wh-a,Nexus Goods,182.0,20,50.07,131.25,74,36,in-stock,7 days,16-03-2025,2025-11-17
+228,SKU-1009,LED MONITOR 24,office supplies,DISPLAYS,North Hub,Acme Supply ,0.0,20,$40.66,68.81,108,77,In Stock,21,2025/13/05,Jun 16 2025
+229,SKU-1004, Office Chair,electronics ,Office,WH-B,Nexus Goods,106.0,20,51.05,117.0,41,43,low stock,3,Mar 13 2025,Mar 17 2025
+230,SKU-1007,Ink Cartridge,office supplies,Printer,south hub,Global Traders,21.0,50 ,$28.69,$37.14,59,39,low stock,14,29-12-2025,2026-01-21 
+231,SKU-1004,office chair,,Office,North Hub,Prime Office,181.0,75,72.67,$97.19,101,35,OUT OF STOCK,10days,08/11/2025,06/16/2025
+232,sku 1009,LED Monitor 24 ,ELECTRONICS,Displays,WH-C,Acme Supply ,,20,21.95,$40.61,20,46,Backorder,7 days,01/12/2025,2025-11-04 
+233,SKU-1006, NOTEBOOK PACK  ,,paper,wh-a,Prime Office,153.0,50 ,38.66,86.74,61,49,Backorder,7 days,2025-04-07 ,Oct 19 2025
+234,SKU-1003,usb-c hub,office supplies,Accessories, WH-B ,Prime Office,109.0,,20.15,38.44,115,76,in-stock,3,2025-05-21,2025-02-12
+235,SKU-1005,standing desk,furniture,OFFICE,WH-A,Acme Supply,47.0,30,16.9,38.57,34,45,in stock,14,Nov 29 2025,2025/07/08
+236,SKU-1012,Phone Charger,ELECTRONICS,ACCESSORIES,WH-B,GLOBAL TRADERS,220.0, 30,55.3,145.74,92,77,in-stock,14,2025-01-24,2026/01/19
+237,SKU-1012,Phone  Charger,ELECTRONICS,ACCESSORIES,WH-B,Global Traders,208.0,30,49.73,113.39,70,41,Backorder,5,06/25/2025,08-11-2025
+238,SKU-1007,Ink  Cartridge,Office Supplies, Printer ,North Hub,Acme Supply,0.0,,32.42,68.67,118,28,in stock,21,16-08-2025,04/19/2025
+239,SKU-1005,Standing Desk,Furniture , Office ,,Urban Retail,69.0,75,55.35,$72.14,57,30,low stock,21,Sep 12 2025,26-01-2026
+240,SKU-1005,Standing  Desk,Furniture,office,wh-a,Acme Supply ,, 30,47.48,100.93,81,28,OUT OF STOCK,10days,10/16/2025,2026-02-03 
+241,SKU-1004,OFFICE CHAIR,Furniture, Office ,south hub,Acme Supply ,159.0,30,$42.53,94.02,82,79,Backorder,3,2025-02-21 ,2025-04-09
+242,sku 1004,Office  Chair,office supplies, Office ,wh-a,,210.0,30, 38.41 ,56.71,79,10, Low Stock ,21,2025/03/04,2025-05-17
+243,SKU-1001,Laptop Pro 15 ,ELECTRONICS,COMPUTERS,WH-C,Global Traders,171.0,50 ,48.69,103.03,41,21,Backorder,21,12/01/2025,07/17/2025
+244,SKU-1008,Water Bottle,Lifestyle,TRAVEL,North Hub,Global Traders,115.0,, 10.73 ,24.81,66,53,low stock,10,08-01-2026,2025/01/30
+245,SKU-1010,KEYBOARD,electronics, Accessories ,WH-C,GLOBAL TRADERS,44.0,40, 35.95 ,52.39,92,76,in-stock,5,2025-05-14 ,02/12/2025
+246,SKU-1008,WATER BOTTLE,Lifestyle,TRAVEL,WH-B,Acme Supply ,200.0,30,$31.99,85.87,43,33,in-stock,3,01/12/2026,Nov 28 2025
+247,SKU-1012,PHONE CHARGER,Furniture ,accessories,WH-A,Prime Office,167.0,50,82.04,178.51,104,92, Low Stock ,14,2025-02-21 ,2025/04/12
+248,SKU-1011,DESK LAMP,furniture, Lighting ,south hub,Prime Office,227.0, 30,$2.74,N/A,47,32,in-stock,10days,2025/02/20,12/09/2025
+249,SKU-1002,WIRELESS MOUSE,ELECTRONICS,ACCESSORIES,south hub,Global Traders,219.0,30,68.77,$164.55,31,46,Backorder,14,2025/05/03,2025/01/28
+250,SKU-1005,Standing Desk,Furniture ,Office,WH-B,Acme Supply ,164.0,30,25.23,33.52,33,24,In Stock,7,Jul 14 2025,Feb 17 2025
+251,SKU-1012,Phone  Charger,ELECTRONICS,Accessories,south hub,Urban Retail,190.0,75,16.82,$22.64,94,47,low stock,14,Jul 01 2025,19-09-2025
+252,SKU-1009,LED MONITOR 24,,DISPLAYS, WH-B ,Prime Office,180.0,,65.9,114.11,31,20,Backorder,3,29-05-2025,2025/05/31
+253,SKU-1011,DESK LAMP,office supplies,Lighting,south hub,Nexus Goods,154.0,60,14.37,30.67,29,41,In Stock,21,22-12-2025,01/09/2025
+254,SKU-1008,water bottle,Furniture ,travel,North Hub,GLOBAL TRADERS,132.0,20,10.13,$22.83,41,62,OUT OF STOCK,7 days,23-06-2025,2025-08-04
+255,SKU-1006,Notebook Pack,office supplies, Paper ,North Hub,Urban Retail,227.0,,4.19,5.59,100,71, Low Stock ,14,20-05-2025,14-08-2025
+256,SKU-1002,Wireless Mouse,Electronics,ACCESSORIES,,Prime Office,33.0,50,5.66,$12.72,69,32,in-stock,21,2025/05/04,2025-04-30
+257,SKU-1007,Ink  Cartridge,Office Supplies,PRINTER,south hub,Nexus Goods,130.0,50,52.16,112.85,42,49,low stock,7 days,2025-08-05,2025-05-05 
+258,SKU-1002,Wireless  Mouse,Electronics,Accessories,North Hub,Nexus Goods,157.0,60,$52.72,$122.63,116,95,in-stock,10,14-08-2025,2025-02-16
+259,SKU-1009, LED Monitor 24,Furniture ,DISPLAYS,south hub,GLOBAL TRADERS,139.0,,30.3,58.03,137,64,low stock,10,Jul 10 2025,2025-05-29 
+260,SKU-1006,Notebook  Pack,,PAPER,WH-A,Prime Office,154.0,40,13.08,23.5,82,21,low stock,10,04-07-2025,2025-04-24 
+261,SKU-1004,office chair,FURNITURE,OFFICE,WH-B,Acme Supply ,83.0,,8.43,11.95,36,46,OUT OF STOCK,,2025-11-27,03/31/2025
+262,SKU-1011, Desk Lamp,,lighting, WH-B ,Global Traders,0.0, 30,17.2,$39.59,52,7,in-stock,21,Jun 13 2025,Oct 18 2025
+263,SKU-1009,LED Monitor 24 ,Electronics,displays, WH-B ,Acme Supply,20.0,20,18.45,21.67,6,63,in-stock,10days,28-04-2025,14-08-2025
+264,SKU-1012,Phone Charger,electronics ,accessories,WH-C,GLOBAL TRADERS,40.0,30,50.32,125.73,87,9, Low Stock ,3,Aug 14 2025,11/05/2025
+265,SKU-1005,standing desk,,OFFICE,WH-A,Prime Office,123.0,,25.47,39.07,15,35,low stock,5,2025-12-22 ,2025-06-06 
+266,SKU-1003,USB-C HUB,electronics,ACCESSORIES, WH-B ,Global Traders,100.0,50 ,49.16,126.53,90,12,low stock,10,Aug 30 2025,09/17/2025
+267,SKU-1010, Keyboard,office supplies, Accessories , WH-B ,Acme Supply ,87.0,40, 45.57 ,101.9,96,0,In Stock,7 days,03/29/2025,30-05-2025
+268,SKU-1008,water bottle,,Travel, WH-B ,Prime Office,221.0,,31.65,$45.87,108,32,In Stock,3,2025/11/27,09/15/2025
+269,SKU-1002,Wireless Mouse ,electronics,Accessories,WH-C,Acme Supply ,53.0, 30,35.9,$86.19,95,45,low stock,14,11/26/2025,03/22/2025
+270,SKU-1006,Notebook Pack,Furniture ,Paper, WH-B ,Acme Supply,0.0,50,48.65,$115.41,0,15,low stock,3,01/06/2026,07/31/2025
+271,SKU-1010,KEYBOARD,ELECTRONICS, Accessories , WH-B ,Urban Retail,27.0,,1.69,$3.90,11,15, Low Stock ,10days,2025-12-13,Aug 12 2025
+272,SKU-1007, Ink Cartridge,OFFICE SUPPLIES,PRINTER,WH-B,Acme Supply ,71.0,20,33.93,39.72,43,0,in-stock,10,2025/13/05,2025-09-07 
+273,SKU-1001,Laptop Pro 15,electronics,Computers,south hub,GLOBAL TRADERS,105.0,30,54.45,86.83,88,49,Backorder,7,2025-06-01 ,06/06/2025
+274,SKU-1008, Water Bottle,electronics ,Travel,WH-C,Global Traders,169.0,50 ,52.85,69.52,102,95,in stock,7 days,04/27/2025,2025/07/14
+275,SKU-1004,Office Chair ,,Office,south hub,,94.0,30,$29.57,59.71,106,91,in stock,14,Aug 02 2025,2025-02-11 
+276,SKU-1011,DESK LAMP,office supplies, Lighting ,south hub,Urban Retail,243.0,30,11.87,28.65,47,0,In Stock,7,2025-10-11 ,2025-04-10
+277,SKU-1004, Office Chair,Furniture ,OFFICE,North Hub,Urban Retail,178.0,60,36.11,79.45,56,40,In Stock,14,May 29 2025,2025/04/06
+278,SKU-1009,led monitor 24,ELECTRONICS,Displays,North Hub,Prime Office,224.0,60,$29.14,60.39,91,61,OUT OF STOCK,10,03-11-2025,2025-05-04 
+279,SKU-1008,water bottle,Furniture ,TRAVEL,North Hub,Prime Office,148.0,,44.25,98.03,58,12,Backorder,7 days,01/23/2025,Apr 08 2025
+280,SKU-1003,usb-c hub,ELECTRONICS,accessories,WH-C,Prime Office,177.0,75,$49.27,123.81,49,66,OUT OF STOCK,21,2025/05/18,24-08-2025
+281,SKU-1005, Standing Desk,Furniture, Office ,North Hub,Acme Supply,191.0,60,9.37,N/A,50,31,low stock,7 days,04/16/2025,2025/07/22
+282,SKU-1005,Standing  Desk,,office, WH-B ,Acme Supply,47.0,50,41.45,109.99,25,31,In Stock,3,2025/07/10,10/21/2025
+283,SKU-1005,STANDING DESK,electronics ,OFFICE,WH-A,Urban Retail,139.0,75,42.0,51.39,66,112,In Stock,21,Sep 14 2025,10-07-2025
+284,SKU-1004, Office Chair,Furniture,office,WH-C,Global Traders,79.0,40, 40.0 ,58.96,12,59,Backorder,10days,2025-12-08,2025-06-21
+285,SKU-1007,Ink Cartridge,Furniture ,Printer,North Hub,Prime Office,212.0,50,59.28,$99.36,32,36,In Stock,,2025/13/05,2025-09-09
+286,SKU-1002, Wireless Mouse,office supplies,Accessories,WH-C,Acme Supply ,220.0,50 ,33.13,$67.90,88,15,in stock,5,2025-01-07 ,2025/07/16
+287,SKU-1001,LAPTOP PRO 15,, Computers , WH-B ,Acme Supply,230.0,50 ,$55.54,121.12,71,21,in stock,10,2025-05-22,09-12-2025
+288,SKU-1007,INK CARTRIDGE,Office Supplies,PRINTER,WH-B,Urban Retail,107.0, 30, 38.03 ,95.77,64,41, Low Stock ,10days,2025-11-21,01/08/2026
+289,SKU-1009,LED Monitor 24 ,office supplies,DISPLAYS,WH-A,GLOBAL TRADERS,102.0,75,$38.85,81.68,103,0,low stock,10days,2025/13/05,03-02-2026
+290,SKU-1009,LED  Monitor  24,Electronics,Displays,WH-B,Prime Office,10.0,30,4.1,6.79,30,0,OUT OF STOCK,,2025-02-06,03/21/2025
+291,SKU-1003,USB-C  Hub,ELECTRONICS, Accessories ,WH-C,Global Traders,164.0, 30,36.91,78.7,46,24,Backorder,7 days,17-06-2025,03/08/2025
+292,SKU-1002, Wireless Mouse,electronics,Accessories, WH-B ,GLOBAL TRADERS,132.0,60,38.56,$99.33,66,23, Low Stock ,7,2025-12-14,2025-08-27
+293,SKU-1008,Water  Bottle,Furniture , Travel ,south hub,Global Traders,171.0,30,5.63,$6.75,98,0,in-stock,7 days,2025/06/24,2025-04-13
+294,SKU-1011, Desk Lamp,electronics , Lighting ,North Hub,Acme Supply,72.0, 30, 10.95 ,17.75,82,0,In Stock,10days,11/15/2025,Feb 15 2025
+295,SKU-1002, Wireless Mouse,ELECTRONICS,ACCESSORIES,wh-a,,265.0,,4.11,8.78,125,58,low stock,14,Jan 15 2026,2025/02/13
+296,SKU-1001,Laptop Pro 15,, Computers , WH-B ,GLOBAL TRADERS,122.0,60,43.72,107.73,131,71,low stock,7 days,2025-09-12 ,07/11/2025
+297,SKU-1007, Ink Cartridge,Furniture , Printer ,south hub,Acme Supply,0.0,30,58.88,88.32,63,0,Backorder,10days,2025/06/07,23-09-2025
+298,SKU-1001,LAPTOP PRO 15,, Computers ,WH-B,Acme Supply,180.0,40, 10.78 ,$13.34,61,51,low stock,10days,2025-06-02 ,02/05/2026
+299,SKU-1011, Desk  Lamp  ,electronics ,LIGHTING,WH-C,Prime Office,68.0,50 ,47.95,$71.82,19,50,In Stock,7 days,01/23/2025,02/10/2025
+300,SKU-1007,Ink  Cartridge,office supplies,PRINTER,WH-C,Acme Supply ,76.0,,31.35,39.22,122,48, Low Stock ,10,2025-06-05 ,2025/07/05
+301,SKU-1006,Notebook Pack,Office Supplies, Paper ,wh-a,GLOBAL TRADERS,33.0,,32.66,76.06,28,45,in stock,5,2025-10-21 ,Jul 02 2025
+302,SKU-1012,Phone  Charger,Electronics,ACCESSORIES,wh-a,Global Traders,132.0,60,36.7,58.82,57,28,in-stock,10days,19-12-2025,2026/01/27
+303,SKU-1002, Wireless Mouse,electronics , Accessories ,WH-C,Nexus Goods,155.0,75,56.15,129.95,,43,in-stock,,Mar 17 2025,19-02-2025
+304,SKU-1007,Ink Cartridge,electronics ,printer,wh-a,GLOBAL TRADERS,124.0,60, 60.07 ,152.71,92,23,OUT OF STOCK,14,01/13/2025,2026/01/09
+305,SKU-1006,notebook pack,OfficeSupplies,PAPER,North Hub,Global Traders,125.0,50 , 5.12 ,13.17,21,45,in stock,21,2025-05-15,10/15/2025
+306,SKU-1004,Office Chair,electronics ,OFFICE,wh-a,Acme Supply,170.0,50,$54.09,$97.85,44,4,OUT OF STOCK,3,Sep 01 2025,04/07/2025
+307,SKU-1006,Notebook Pack,, Paper ,North Hub,GLOBAL TRADERS,151.0, 30,31.54,40.13,69,49,low stock,21,2025/09/03,2025-06-23 
+308,SKU-1006, Notebook Pack,electronics ,PAPER,wh-a,Nexus Goods,177.0,30,48.09,$85.91,84,31,in stock,10days,2025/10/04,01/23/2025
+309,SKU-1002, Wireless Mouse,,ACCESSORIES,WH-B,Urban Retail,199.0,, 24.94 ,55.9,57,100,In Stock,,2026-01-08,23-01-2025
+310,SKU-1010,Keyboard ,electronics, Accessories ,North Hub,Acme Supply,148.0,60,11.68,15.81,107,75,in stock,3,2025-07-31 ,07/05/2025
+311,SKU-1007,Ink Cartridge ,OFFICE SUPPLIES,printer,wh-a,Prime Office,211.0,60,$38.94,$60.84,67,38,OUT OF STOCK,5,05/03/2025,01-03-2025
+312,SKU-1012,Phone Charger ,, Accessories ,wh-a,Acme Supply ,64.0,50,$65.60,152.57,42,30,low stock,7,04-06-2025,2026-01-20
+313,SKU-1010, Keyboard,office supplies,Accessories,wh-a,Acme Supply,84.0,,$72.25,99.7,85,33,OUT OF STOCK,3,2025/12/17,11/28/2025
+314,SKU-1001,LAPTOP PRO 15,Electronics,computers,WH-B,Prime Office,116.0,75,45.21,$102.55,85,0, Low Stock ,5,2025-07-22 ,11-09-2025
+315,SKU-1012,Phone Charger,Furniture , Accessories , WH-B ,Global Traders,192.0, 30,30.64,56.34,30,33,in-stock,21,2025-03-01 ,2025/04/30
+316,SKU-1007,INK CARTRIDGE,OfficeSupplies,PRINTER,south hub,,183.0,50 ,$70.17,107.84,60,61,low stock,10days,2026-01-03 ,2026-01-09 
+317,SKU-1010,keyboard,ELECTRONICS,ACCESSORIES,WH-A,Prime Office,54.0,40,44.83,95.9,83,0,OUT OF STOCK,,Jun 25 2025,2025-01-18 
+318,SKU-1004, Office Chair,, Office ,WH-B,Nexus Goods,78.0, 30,$50.82,68.82,0,33,in stock,14,2025-04-20 ,07-01-2026
+319,SKU-1006,Notebook  Pack,electronics ,Paper,WH-B,Global Traders,168.0, 30,1.19,$2.31,41,46,Backorder,21,02-11-2025,2025-04-16
+320,SKU-1006,Notebook Pack,OFFICE SUPPLIES,PAPER,WH-A,Acme Supply ,191.0,20, 9.43 ,21.05,93,54, Low Stock ,3,10/17/2025,12/01/2025
+321,SKU-1002,Wireless  Mouse,Electronics,ACCESSORIES,WH-C,Urban Retail,215.0,50 ,58.26,$125.97,66,59,Backorder,5,2025-07-02,2026-02-05
+322,SKU-1011,Desk Lamp,Furniture,LIGHTING,WH-A,,0.0,,8.0,15.53,19,34, Low Stock ,7,Apr 02 2025,2025/10/23
+323,SKU-1003,USB-C  Hub,ELECTRONICS,ACCESSORIES,wh-a,Urban Retail,194.0,40,0.67,$1.09,43,5,low stock,7 days,2025/12/19,02/25/2025
+324,SKU-1006,Notebook Pack ,electronics ,Paper,south hub,GLOBAL TRADERS,0.0, 30,$64.54,160.68,58,94, Low Stock ,5,2025-02-18,Jan 27 2026
+325,SKU-1012, Phone Charger,Electronics,ACCESSORIES,wh-a,Nexus Goods,214.0,60,16.57,$36.86,0,107,low stock,10days,10-07-2025,2025-06-27
+326,SKU-1005,Standing Desk,Furniture,OFFICE,wh-a,Acme Supply,87.0,40,12.11,30.54,79,49,low stock,7 days,2025-06-06,11/18/2025
+327,SKU-1004,Office Chair ,FURNITURE,office, WH-B ,GLOBAL TRADERS,66.0,20,28.08,42.1,60,47,low stock,7 days,2025/13/05,02-05-2025
+328,SKU-1001,LAPTOP PRO 15,Electronics, Computers ,North Hub,Urban Retail,180.0,75,27.93,$51.00,,63,low stock,,2025/03/06,2025-12-17 
+329,SKU-1002,Wireless Mouse ,,ACCESSORIES,wh-a,Prime Office,145.0,50 ,56.89,93.81,46,42,In Stock,10days,2025-05-14 ,12/02/2025
+330,SKU-1004,Office Chair,Furniture, Office ,North Hub,Acme Supply,27.0,50,64.98,97.05,6,51,OUT OF STOCK,14,24-04-2025,2025-06-24 
+331,SKU-1010,keyboard,Electronics,ACCESSORIES,wh-a,GLOBAL TRADERS,48.0,75,41.75,60.06,81,0,in-stock,10days,Sep 17 2025,15-01-2025
+332,SKU-1005, Standing Desk,Furniture ,office, WH-B ,GLOBAL TRADERS,,40, 0.13 ,0.18,104,31,in-stock,5,Jan 12 2025,29-10-2025
+333,SKU-1010,KEYBOARD,office supplies,Accessories, WH-B ,Nexus Goods,0.0,,20.96,54.44,100,89,in-stock,3,07/15/2025,Oct 22 2025
+334,SKU-1003,USB-C HUB,Furniture , Accessories ,WH-B,GLOBAL TRADERS,221.0,30,19.31,N/A,49,94,low stock,,08/23/2025,2025-08-19
+335,SKU-1003,USB-C  Hub,ELECTRONICS,accessories,,Prime Office,61.0,50 ,28.31,50.62,21,10,In Stock,5,2025/13/05,2025-06-01 
+336,SKU-1010,keyboard,Electronics,Accessories,wh-a,Acme Supply ,216.0,30,47.61,127.12,70,62,low stock,5,2025/04/18,02/08/2025
+337,SKU-1002,wireless mouse,electronics, Accessories ,wh-a,Acme Supply,201.0, 30,65.21,131.71,54,34,low stock,21,2025/09/10,2025/02/23
+338,SKU-1004,Office  Chair,FURNITURE,office,North Hub,Urban Retail,38.0,50,56.65,86.91,36,0,in stock,,2025-12-20,2025/07/20
+339,SKU-1009, LED Monitor 24,Furniture ,displays,WH-B,,98.0,50 ,35.49,51.15,84,75,in-stock,21,2025-09-27,11/20/2025
+340,SKU-1002,WIRELESS MOUSE,Electronics, Accessories ,North Hub,,61.0,20,$19.00,$44.80,43,8,Backorder,10days,2025-07-19 ,2025-09-26 
+341,SKU-1006, Notebook Pack,office supplies, Paper , WH-B ,GLOBAL TRADERS,111.0,20,44.22,55.49,56,0,In Stock,,2025-02-07,2025/08/15
+342,SKU-1006,Notebook Pack ,Office Supplies,Paper, WH-B ,Acme Supply ,24.0,20,$60.72,134.62,19,67,in-stock,7,23-09-2025,2025/08/01
+343,SKU-1009,LED MONITOR 24,Electronics,DISPLAYS,wh-a,Global Traders,170.0,20,28.56,66.81,20,51,in stock,10,2025-06-22,2025-07-31
+344,SKU-1004, Office Chair,Furniture,OFFICE,south hub,Global Traders,49.0,20,31.48,71.43,58,23, Low Stock ,7 days,11/14/2025,2025/09/28
+345,SKU-1010,Keyboard,electronics,accessories, WH-B ,Urban Retail,101.0,,28.83,49.53,11,39,Backorder,7,01/01/2025,2026-01-11
+346,SKU-1003,USB-C  Hub,,Accessories,WH-A,Global Traders,69.0,50 , 1.48 ,2.31,43,36, Low Stock ,14,2025/06/17,06/15/2025
+347,SKU-1011,Desk Lamp,furniture,lighting, WH-B ,Global Traders,71.0,50 , 6.23 ,12.29,82,65, Low Stock ,14,2025/12/03,09-01-2025
+348,SKU-1009,LED Monitor 24 ,Electronics, Displays ,wh-a,Acme Supply ,172.0,40,41.5,58.2,11,48,Backorder,7,2025-05-23,2025/03/18
+349,SKU-1001,laptop pro 15,office supplies,COMPUTERS,WH-A,Acme Supply,45.0,30,78.75,160.7,36,65,in-stock,21,2025-11-04 ,01/22/2026
+350,sku 1004,Office  Chair,furniture, Office , WH-B ,Prime Office,0.0,40,11.41,23.18,36,66,in stock,10,2025/08/14,2025-04-29 
+351,SKU-1008,Water Bottle,LIFESTYLE, Travel ,North Hub,Acme Supply,163.0,40,40.76,N/A,0,78,in stock,5,2025/06/07,Jun 02 2025
+352,SKU-1012, Phone Charger,Furniture , Accessories ,WH-B,Global Traders,45.0,50 ,$67.31,128.86,120,69,OUT OF STOCK,10,Jan 03 2025,2025-03-18
+353,SKU-1010, Keyboard,Furniture ,accessories,wh-a,Prime Office,199.0,30,9.77,24.87,145,51,in stock,14,2025/06/07,2025-07-11 
+354,SKU-1012, Phone Charger,electronics, Accessories ,WH-C,Acme Supply,199.0,60,17.84,42.45,52,9,in stock,10,03/02/2025,2026-01-28 
+355,SKU-1005,STANDING DESK,FURNITURE,office,WH-A,GLOBAL TRADERS,100.0,50,35.31,68.46,63,86,OUT OF STOCK,3,2025/13/05,2025/05/26
+356,SKU-1006,notebook pack,OfficeSupplies,paper,WH-B,,158.0, 30,39.87,$50.11,56,105,OUT OF STOCK,5,2025/07/18,11-05-2025
+357,SKU-1002,wireless mouse,Electronics,ACCESSORIES,wh-a,Global Traders,,30,$58.76,$135.93,0,18,In Stock,10,2025/08/05,Mar 24 2025
+358,SKU-1008,WATER BOTTLE,Lifestyle,travel,WH-A,Acme Supply,152.0,75,31.78,41.16,160,122,in stock,5,17-06-2025,2025-12-20
+359,SKU-1012,Phone Charger,electronics,accessories, WH-B ,GLOBAL TRADERS,,40,13.58,15.72,50,97,Backorder,3,10-03-2025,11/16/2025
+360,SKU-1002,WIRELESS MOUSE,office supplies, Accessories ,wh-a,Acme Supply,210.0,30,41.55,62.12,5,19,In Stock,14,Dec 01 2025,2025/01/26
+361,SKU-1010,KEYBOARD,Furniture , Accessories ,WH-A,Global Traders,0.0,75,4.3,8.83,70,68,in-stock,,07-01-2025,01/01/2026
+362,SKU-1005,Standing  Desk,electronics ,OFFICE,south hub,Acme Supply ,15.0,75,37.23,57.13,112,50,In Stock,3,02/06/2025,2025-10-28
+363,SKU-1010,KEYBOARD,electronics ,Accessories,North Hub,Prime Office,95.0, 30,47.33,N/A,73,47,In Stock,,11-10-2025,12/26/2025
+364,SKU-1006, Notebook Pack,Office Supplies,paper,WH-A,Urban Retail,77.0,50 ,$26.61,$55.22,58,28,In Stock,7 days,2025-12-01,Nov 14 2025
+365,SKU-1005,Standing Desk,furniture,Office,WH-B,Acme Supply ,227.0, 30,52.96,139.74,93,105,low stock,21,2025-07-30,Jun 24 2025
+366,SKU-1011, Desk Lamp,Furniture , Lighting , WH-B ,GLOBAL TRADERS,246.0,50,63.47,162.0,68,39, Low Stock ,,Feb 23 2025,2025-02-08 
+367,SKU-1007,Ink  Cartridge,office supplies,Printer,WH-C,Global Traders,304.0,60,21.62,$48.81,33,19,in stock,21,2025-04-27 ,24-03-2025
+368,SKU-1007,ink cartridge,electronics ,PRINTER,WH-B,Urban Retail,, 30,43.45,103.92,91,38,In Stock,10days,2025/04/17,09/25/2025
+369,SKU-1011, Desk Lamp  ,electronics ,LIGHTING, WH-B ,Prime Office,0.0,75,41.45,57.83,89,46,In Stock,7,04-05-2025,2025-05-25
+370,SKU-1008,Water  Bottle,electronics ,travel,south hub,Global Traders,109.0,30, 46.33 ,$57.08,105,43,In Stock,10days,Feb 07 2025,2025-12-18 
+371,SKU-1008,Water Bottle,Lifestyle, Travel , WH-B ,Acme Supply ,6.0,50,23.79,N/A,49,0, Low Stock ,10,22-05-2025,Jan 27 2025
+372,SKU-1012,PHONE CHARGER,ELECTRONICS,accessories,wh-a,Urban Retail,181.0,75,19.72,37.97,72,50,low stock,3,08-01-2025,2025-04-10 
+373,SKU-1002,Wireless Mouse,Electronics,Accessories,WH-C,Global Traders,95.0,75,67.61,128.2,35,24,in stock,,2026/01/16,05-02-2026
+374,SKU-1009, LED Monitor 24,Electronics,Displays,south hub,Urban Retail,143.0, 30,51.82,139.88,54,15,In Stock,7 days,2025-04-16 ,Mar 16 2025
+375,SKU-1009,LED MONITOR 24,Electronics,DISPLAYS,WH-B,Acme Supply ,175.0,60,$47.10,58.63,127,38,in-stock,,20-09-2025,2025/04/08
+376,SKU-1004,Office Chair,electronics ,Office,wh-a,Urban Retail,137.0, 30,23.68,48.66,2,47,in stock,7 days,01-07-2025,01/03/2026
+377,sku 1005, Standing Desk,furniture,OFFICE, WH-B ,Prime Office,188.0,30,14.75,$35.49,31,9, Low Stock ,,2025-12-12,2025-09-10
+378,SKU-1003, USB-C Hub,Electronics,accessories, WH-B ,Nexus Goods,227.0,30,22.35,49.5,75,19,in stock,7,18-09-2025,2025/05/02
+379,sku 1010,Keyboard,ELECTRONICS,ACCESSORIES, WH-B ,Acme Supply,126.0,60,$22.50,$54.73,0,47,In Stock,10,Nov 30 2025,2025-05-22 
+380,SKU-1002,Wireless Mouse,office supplies,Accessories,WH-C,Prime Office,162.0,,6.68,12.83,48,32,in stock,,02/27/2025,2025-09-21 
+381,SKU-1003,USB-C Hub ,office supplies,accessories,wh-a,Global Traders,33.0,,$29.97,35.26,0,52, Low Stock ,5,2025-01-12,03/26/2025
+382,sku 1012,Phone Charger ,electronics , Accessories ,WH-A,Urban Retail,214.0, 30,9.77,13.87,52,87,Backorder,7 days,Dec 20 2025,Sep 04 2025
+383,SKU-1008,Water Bottle,Lifestyle,travel, WH-B ,,129.0, 30, 24.63 ,63.88,23,50, Low Stock ,10,May 30 2025,08/10/2025
+384,SKU-1012,Phone  Charger,,Accessories,North Hub,Global Traders,109.0,,47.63,$62.94,1,77,low stock,5,2025-08-02,Aug 25 2025
+385,SKU-1008,WATER BOTTLE,, Travel ,WH-B,Acme Supply ,87.0,40,$47.85,70.37,29,6,in stock,7 days,2025/11/09,2025-09-21 
+386,SKU-1005,Standing Desk ,FURNITURE,Office,,Global Traders,74.0,40,15.91,23.39,41,64,low stock,5,02/02/2025,2025/02/17
+387,SKU-1008, Water Bottle,LIFESTYLE,Travel,south hub,GLOBAL TRADERS,206.0,60,39.07,$78.24,36,31, Low Stock ,7,2025/11/12,2025-04-03
+388,SKU-1010, Keyboard,ELECTRONICS,Accessories,wh-a,Acme Supply ,167.0,50 ,57.73,90.01,43,41,low stock,7,Feb 08 2025,2025-09-29
+389,SKU-1012, Phone Charger,electronics, Accessories ,North Hub,Urban Retail,59.0,30,39.14,$57.91,88,0,low stock,21,2025/06/10,2025-02-13
+390,SKU-1010,KEYBOARD,Furniture ,accessories,WH-C,GLOBAL TRADERS,140.0,20,23.99,39.65,0,54,In Stock,21,08-07-2025,10/21/2025
+391,SKU-1001,LAPTOP PRO 15,electronics , Computers ,WH-A,GLOBAL TRADERS,112.0, 30,42.39,82.55,7,109, Low Stock ,7,2025-10-13,2026-01-19 
+392,SKU-1008,water bottle,,travel,south hub,Urban Retail,128.0, 30,28.14,61.62,108,64,in stock,5,2025-05-29,18-09-2025
+393,SKU-1006,Notebook Pack ,OfficeSupplies,PAPER,North Hub,Urban Retail,186.0,40,58.26,133.36,0,95, Low Stock ,,2025-12-10,Jul 24 2025
+394,SKU-1001,laptop pro 15,electronics , Computers ,WH-C,Acme Supply,92.0,30,40.71,N/A,87,23,in-stock,7 days,2025-08-21 ,2025-03-18
+395,SKU-1011,Desk Lamp,Furniture,LIGHTING,south hub,GLOBAL TRADERS,145.0,50,50.26,116.5,53,59,In Stock,3,12/31/2025,06/12/2025
+396,SKU-1012,Phone Charger ,office supplies,ACCESSORIES,south hub,GLOBAL TRADERS,0.0,40,11.16,18.78,14,56, Low Stock ,3,2026-01-15 ,2025-06-11 
+397,SKU-1006,NOTEBOOK PACK,,paper,WH-C,,,75,40.26,88.29,49,43, Low Stock ,7 days,02-02-2025,02/24/2025
+398,SKU-1009,LED Monitor 24 ,Electronics,DISPLAYS, WH-B ,Acme Supply,198.0,75,49.28,132.48,14,75,low stock,10,Jun 05 2025,13-09-2025
+399,SKU-1008,Water Bottle,lifestyle,TRAVEL,North Hub,GLOBAL TRADERS,118.0,50,51.38,110.93,0,0,In Stock,10days,2025-06-03,2025/02/26
+400,SKU-1011, Desk  Lamp  ,electronics ,LIGHTING,WH-B,Urban Retail,167.0,40,1.01,1.26,68,55, Low Stock ,10days,2025-11-14 ,2026-02-04 
+401,SKU-1008, Water Bottle  ,Furniture ,TRAVEL,WH-A,Prime Office,131.0,20,42.11,82.08,64,58,Backorder,14,2025-01-23 ,15-12-2025
+402,SKU-1002, Wireless Mouse,office supplies, Accessories ,North Hub,Prime Office,87.0,75,34.56,$76.94,157,79,OUT OF STOCK,21,2025/13/05,11/04/2025
+403,SKU-1007,Ink  Cartridge,electronics ,PRINTER,WH-C,Nexus Goods,168.0,50,42.85,$65.68,29,51,In Stock,10,2025-12-18 ,2025-01-04
+404,SKU-1002,Wireless Mouse ,electronics,accessories,WH-B,Global Traders,100.0,50,53.92,124.45,22,0,In Stock,3,22-03-2025,04/03/2025
+405,SKU-1009,LED  Monitor  24,ELECTRONICS,displays,WH-A,Acme Supply,75.0,60,48.93,116.82,141,75,In Stock,,2025-06-22,01/19/2026
+406,SKU-1001,laptop pro 15,Furniture ,computers,,Nexus Goods,41.0,50,30.62,47.26,21,39,in stock,3,2025/08/31,2025-11-24
+407,SKU-1004, Office Chair,,office,south hub,Acme Supply,48.0, 30,2.12,3.18,70,50,low stock,5,2025-09-21,2025-03-06
+408,SKU-1003, USB-C Hub,electronics , Accessories ,WH-A,Global Traders,106.0,40, 41.92 ,85.94,126,48,OUT OF STOCK,14,2025-11-02 ,09-03-2025
+409,SKU-1002,wireless mouse,Furniture ,accessories,WH-B,Global Traders,89.0,,52.32,87.94,0,67,in-stock,7 days,2025/13/05,2025-03-16
+410,SKU-1001,Laptop  Pro  15,Furniture ,Computers,WH-A,Prime Office,58.0,, 18.67 ,24.67,58,95,In Stock,10days,2025-12-13,2025/04/10
+411,SKU-1007,ink cartridge,office supplies, Printer ,North Hub,Urban Retail,60.0,60,54.05,106.28,68,3,In Stock,7 days,2025-07-13,2025/01/29
+412,SKU-1012,Phone Charger ,,Accessories,south hub,Nexus Goods,193.0,30,$18.48,N/A,3,21,in-stock,5,2025/13/05,02/20/2025
+413,SKU-1004,Office Chair ,furniture,office,North Hub,Acme Supply ,61.0,60,$46.84,67.41,29,89,in stock,10days,2025/06/20,21-01-2026
+414,SKU-1001,Laptop  Pro  15,ELECTRONICS,COMPUTERS,WH-C,Acme Supply ,137.0,60,20.63,$30.29,25,51,OUT OF STOCK,7 days,Jan 22 2025,25-07-2025
+415,SKU-1009,LED  Monitor  24,ELECTRONICS, Displays ,WH-A,Acme Supply,0.0,50,8.53,11.54,24,63,low stock,7 days,08/24/2025,2025-12-07 
+416,SKU-1012,phone charger,Furniture , Accessories ,WH-C,Global Traders,134.0,75,35.43,63.09,47,0,Backorder,7,2025-09-08,2025-06-21 
+417,SKU-1006,NOTEBOOK PACK,OFFICE SUPPLIES,paper,WH-B,Prime Office,93.0,,0.5,1.05,84,44,OUT OF STOCK,10days,11-11-2025,2025-01-22
+418,SKU-1004, Office Chair,FURNITURE,Office,WH-A,Global Traders,112.0,20, 42.98 ,100.12,66,51,in stock,10,2025/08/04,2025-04-22
+419,SKU-1009,led monitor 24,ELECTRONICS, Displays ,WH-A,Acme Supply,147.0,50,$23.22,$45.76,8,55,in stock,5,11-06-2025,12/09/2025
+420,SKU-1002,Wireless  Mouse,Electronics,ACCESSORIES,south hub,Acme Supply ,235.0,, 55.23 ,142.56,47,63, Low Stock ,10,2025-01-31,2025-12-05
+421,SKU-1007, Ink Cartridge,electronics ,printer,WH-C,Nexus Goods,84.0,60,42.69,78.96,33,49,in-stock,3,2025/08/10,2025-04-28
+422,SKU-1005,Standing  Desk,furniture, Office ,,Urban Retail,280.0,50 ,50.45,$109.41,107,21,In Stock,3,2025-03-19,09/27/2025
+423,SKU-1002,Wireless  Mouse,office supplies,Accessories,WH-B,Urban Retail,65.0,50 ,$34.21,$74.11,74,38,in-stock,7,18-09-2025,2025/06/21
+424,SKU-1009, LED Monitor 24,electronics ,Displays,wh-a,Urban Retail,201.0,20,23.99,54.29,102,74,Backorder,21,25-06-2025,20-10-2025
+425,SKU-1001, LAPTOP PRO 15  ,Electronics,Computers,WH-B,Nexus Goods,30.0,60,46.66,81.54,47,75, Low Stock ,10days,2025/10/20,02/16/2025
+426,SKU-1011,desk lamp,,Lighting,wh-a,Nexus Goods,76.0, 30,41.22,81.75,74,0,in-stock,3,08-06-2025,2025-07-17
+427,SKU-1005,standing desk,office supplies,office,North Hub,Global Traders,0.0,30,37.56,76.85,50,75,low stock,21,2025/13/05,2025-10-29 
+428,SKU-1011,DESK LAMP,FURNITURE,lighting,south hub,,138.0,30,$9.58,N/A,66,22,low stock,3,2025-11-26,2025-03-09 
+429,SKU-1012,phone charger,Electronics, Accessories , WH-B ,GLOBAL TRADERS,101.0,60,24.82,42.62,67,2,in stock,21,2025/06/18,04/24/2025
+430,SKU-1003,USB-C Hub,ELECTRONICS,Accessories,south hub,Nexus Goods,30.0,,9.49,$25.02,130,15,OUT OF STOCK,21,03-04-2025,2025-01-04
+431,SKU-1009,LED MONITOR 24,Electronics, Displays ,south hub,Prime Office,50.0,40,11.9,$28.51,32,31,in stock,10days,2025-09-11 ,2025-06-10 
+432,SKU-1009, LED Monitor 24,office supplies,Displays,wh-a,Nexus Goods,169.0,30,38.52,$99.58,66,27,in stock,3,10/20/2025,Apr 20 2025
+433,SKU-1012,PHONE CHARGER,Electronics,ACCESSORIES,south hub,Urban Retail,,40,59.35,90.17,54,54,in-stock,21,2025-01-22,15-07-2025
+434,SKU-1008,WATER BOTTLE,Furniture ,travel, WH-B ,Nexus Goods,0.0,50 ,45.33,$79.56,64,83,in stock,14,2026-01-08,May 06 2025
+435,SKU-1005,Standing Desk,Furniture ,OFFICE,wh-a,Prime Office,0.0,30,35.44,87.56,50,47,Backorder,7,2025-11-25 ,14-09-2025
+436,SKU-1007,INK CARTRIDGE,OfficeSupplies, Printer ,North Hub,Urban Retail,68.0,, 38.96 ,85.55,79,45, Low Stock ,7 days,Aug 05 2025,01/05/2025
+437,SKU-1011,Desk  Lamp,FURNITURE,LIGHTING,wh-a,Acme Supply,95.0,40,$30.42,56.31,40,45,OUT OF STOCK,21,02/02/2025,2025-07-10
+438,SKU-1002,Wireless Mouse ,, Accessories ,North Hub,Acme Supply ,61.0,75,5.2,13.05,101,0, Low Stock ,21,Jan 18 2025,21-01-2026
+439,SKU-1008,Water  Bottle,Lifestyle,travel,WH-B,GLOBAL TRADERS,108.0,50,8.43,13.41,44,15,In Stock,10days,24-10-2025,02-11-2025
+440,SKU-1011,Desk Lamp ,,Lighting, WH-B ,Global Traders,114.0, 30,17.62,22.76,8,53,in-stock,14,2025/07/21,2025-09-28 
+441,SKU-1006, Notebook Pack,office supplies,Paper,WH-A,Urban Retail,224.0,30,41.3,108.19,57,12,Backorder,10days,2025/02/07,2025-03-02 
+442,SKU-1004,Office  Chair,Furniture,Office,south hub,Urban Retail,110.0, 30,$43.23,104.26,30,70,Backorder,5,2025/02/16,03/05/2025
+443,SKU-1009, LED Monitor 24,ELECTRONICS,Displays, WH-B ,Global Traders,113.0,60,41.31,70.9,36,29,in stock,7,2025-01-30,01/03/2025
+444,SKU-1006,Notebook Pack,electronics ,paper,WH-A,Prime Office,134.0,50 ,41.88,$50.31,65,13,OUT OF STOCK,5,09/08/2025,09-03-2025
+445,sku 1003,USB-C Hub,ELECTRONICS,Accessories,WH-A,Urban Retail,57.0,50 ,33.69,86.87,0,74,Backorder,14,Sep 15 2025,19-05-2025
+446,SKU-1012,Phone Charger,Furniture , Accessories ,WH-A,Prime Office,141.0,50 ,34.86,81.25,28,68,OUT OF STOCK,,04/10/2025,2025/02/18
+447,SKU-1001,LAPTOP PRO 15,ELECTRONICS,Computers,wh-a,Urban Retail,94.0,40,72.01,152.62,67,0,Backorder,5,May 23 2025,2025/03/06
+448,sku 1012,phone charger,Furniture ,accessories,wh-a,Acme Supply,174.0,,23.44,46.78,34,36,in stock,5,2025/01/23,Apr 23 2025
+449,SKU-1002, Wireless Mouse,office supplies,Accessories,WH-B,Acme Supply,105.0,75,39.0,$56.72,79,57,low stock,14,2025-08-22,12/18/2025
+450,SKU-1012,Phone Charger ,office supplies,accessories,WH-B,,57.0,30,6.89,9.5,24,54,in-stock,,28-09-2025,2025/11/26
+451,SKU-1008,WATER BOTTLE,Lifestyle,TRAVEL,WH-A,Prime Office,184.0,60,$69.87,123.97,5,45,in-stock,7 days,Sep 10 2025,Jan 27 2025
+452,SKU-1007,Ink Cartridge,Office Supplies,PRINTER,south hub,Global Traders,97.0,20,$25.81,54.06,57,35, Low Stock ,14,22-05-2025,2025-07-28 
+453,SKU-1012,Phone Charger ,office supplies,ACCESSORIES,south hub,Acme Supply,94.0,20,20.89,35.93,66,74,in-stock,5,2025-10-28 ,2025-08-25 
+454,SKU-1006,NOTEBOOK PACK,electronics , Paper ,WH-C,Acme Supply ,245.0,30,$23.31,$61.95,,35,OUT OF STOCK,10days,2025/11/25,Feb 05 2026
+455,SKU-1011,Desk Lamp ,Furniture ,lighting,WH-A,Nexus Goods,48.0,,$54.41,$120.26,24,45,in-stock,7,13-02-2025,2025-08-31 
+456,SKU-1007,Ink Cartridge ,office supplies,Printer,WH-C,GLOBAL TRADERS,7.0,60,26.82,62.99,,89,In Stock,14,2025/09/26,2025-10-03
+457,SKU-1007,ink cartridge,Office Supplies,PRINTER,WH-B,Prime Office,59.0,30,41.2,61.73,0,6, Low Stock ,3,01/07/2025,2025/04/27
+458,SKU-1012, Phone Charger,Electronics,ACCESSORIES,WH-A,Urban Retail,50.0,,$23.81,34.13,67,62,low stock,7 days,01-04-2025,06/28/2025
+459,SKU-1001,LAPTOP PRO 15,Electronics,COMPUTERS,WH-C,GLOBAL TRADERS,0.0,75,$44.36,64.76,13,98,in stock,10days,2025-11-03 ,2025/12/03
+460,sku 1007,INK CARTRIDGE,OFFICE SUPPLIES,PRINTER,North Hub,Prime Office,140.0,60,36.8,72.27,46,42,in stock,5,07/24/2025,2025-12-31
+461,SKU-1007,Ink Cartridge ,office supplies, Printer ,WH-A,Global Traders,115.0,,19.91,36.45,78,51, Low Stock ,14,2025-01-21,2025-03-20
+462,SKU-1002, Wireless Mouse,electronics, Accessories ,WH-C,Urban Retail,174.0,30,32.5,$66.30,76,20,In Stock,10days,16-11-2025,2025/05/12
+463,SKU-1011, Desk Lamp  ,Furniture ,LIGHTING,wh-a,Nexus Goods,400.0,75,19.52,30.38,37,71, Low Stock ,7 days,09/29/2025,2025/06/26
+464,SKU-1006,Notebook  Pack,OfficeSupplies,paper,WH-B,Nexus Goods,213.0,,17.81,$46.78,0,1, Low Stock ,5,2025-10-18 ,2025-07-13 
+465,SKU-1011,Desk  Lamp,office supplies,LIGHTING,WH-C,Prime Office,,30,$18.02,44.18,46,73,In Stock,7 days,Dec 23 2025,2025-01-25 
+466,SKU-1010, Keyboard,,ACCESSORIES,North Hub,Acme Supply,201.0,50 ,$21.48,$38.37,71,69,in-stock,10days,2025-02-28,2025/03/07
+467,SKU-1011,desk lamp,Furniture,Lighting,WH-A,Acme Supply ,227.0,50,30.5,81.63,26,65,in stock,14,02/17/2025,2025-06-01
+468,SKU-1002,Wireless  Mouse,Electronics,Accessories,wh-a,Global Traders,235.0,75,$23.18,38.39,,94,In Stock,10days,Aug 30 2025,2025/11/02
+469,SKU-1009,LED  Monitor  24,office supplies,displays,wh-a,Acme Supply,93.0,60,2.3,5.22,31,32,OUT OF STOCK,7,2025/02/27,2025-09-16
+470,SKU-1002,wireless mouse,Electronics,Accessories,wh-a,Global Traders,157.0, 30,$0.25,0.38,137,113,Backorder,5,14-08-2025,Feb 26 2025
+471,SKU-1008,Water Bottle ,office supplies,travel,WH-B,Acme Supply,56.0,,3.59,4.74,46,55,in-stock,14,26-06-2025,12-07-2025
+472,SKU-1009,led monitor 24,,Displays,wh-a,GLOBAL TRADERS,222.0,50 ,47.86,81.62,45,0,OUT OF STOCK,14,May 07 2025,06/14/2025
+473,SKU-1003,usb-c hub,office supplies, Accessories ,North Hub,Urban Retail,155.0,,50.46,94.65,41,51,OUT OF STOCK,10,2025-11-27,26-02-2025
+474,SKU-1007, Ink Cartridge,, Printer ,WH-C,Prime Office,130.0,50 , 28.72 ,41.61,12,53,Backorder,3,Jun 11 2025,2025-07-06
+475,SKU-1006,NOTEBOOK PACK,,paper,wh-a,Acme Supply,0.0,50,61.61,114.95,21,57,OUT OF STOCK,,Jan 04 2026,Sep 22 2025
+476,SKU-1005,STANDING DESK,electronics ,office,WH-B,GLOBAL TRADERS,55.0,60,41.14,$85.29,45,58, Low Stock ,10,01/17/2025,2025-01-12 
+477,SKU-1004,office chair,,office,WH-A,Global Traders,50.0,60,0.93,1.41,42,32, Low Stock ,,Dec 08 2025,2025-05-03 
+478,SKU-1008,Water Bottle,Lifestyle, Travel ,WH-B,Prime Office,0.0,50,19.72,N/A,0,46,OUT OF STOCK,10,2025/04/03,2025/09/08
+479,SKU-1009,led monitor 24,Electronics,Displays,WH-C,GLOBAL TRADERS,84.0,50,33.8,46.24,143,47,in-stock,7 days,2025/13/05,2025-12-21 
+480,SKU-1003,USB-C  Hub,,ACCESSORIES,south hub,Global Traders,143.0,,$46.05,$84.14,47,25,low stock,21,21-08-2025,2025/01/30
+481,SKU-1003, USB-C Hub,office supplies, Accessories ,wh-a,Global Traders,184.0,,54.09,101.38,0,37,Backorder,,06-03-2025,2025-01-16
+482,SKU-1001,laptop pro 15,Electronics, Computers ,North Hub,Global Traders,86.0,,22.2,$43.89,95,26,OUT OF STOCK,14,Oct 09 2025,2025-02-23 
+483,SKU-1002,Wireless  Mouse,electronics,Accessories,south hub,Prime Office,182.0,75,22.61,47.37,38,64,In Stock,14,2025/12/02,Apr 24 2025
+484,SKU-1010,Keyboard,office supplies,ACCESSORIES, WH-B ,Prime Office,54.0,50 , 30.21 ,73.49,13,16,low stock,10days,2025/13/05,Jun 06 2025
+485,SKU-1004,Office Chair ,FURNITURE,office, WH-B ,Urban Retail,171.0,50 ,45.13,55.85,12,7,Backorder,7 days,Mar 18 2025,2025/05/07
+486,SKU-1008,Water Bottle,Furniture ,Travel,WH-A,Acme Supply ,317.0,60, 20.57 ,$24.63,21,57,OUT OF STOCK,5,15-08-2025,Dec 25 2025
+487,SKU-1001,laptop pro 15,electronics,COMPUTERS,south hub,Acme Supply ,51.0,20,$26.11,66.89,83,72,OUT OF STOCK,21,2025/12/13,2025/08/18
+488,SKU-1005,Standing Desk ,furniture, Office ,WH-C,Prime Office,97.0,60,60.23,85.62,47,35,OUT OF STOCK,3,2025/02/07,Oct 19 2025
+489,SKU-1005,Standing Desk,Furniture,Office, WH-B ,Global Traders,113.0,50,27.26,$71.66,70,51,OUT OF STOCK,,2025/13/05,Jun 11 2025
+490,SKU-1008,Water  Bottle,Lifestyle,TRAVEL, WH-B ,GLOBAL TRADERS,51.0,75,37.0,47.29,33,25,In Stock,7,2025-04-24,2025/07/31
+491,SKU-1007,Ink  Cartridge,Furniture , Printer , WH-B ,Nexus Goods,102.0,40,53.76,142.85,61,80,Backorder,21,10/17/2025,Aug 01 2025
+492,SKU-1008,Water  Bottle,Furniture ,Travel,south hub,Acme Supply,238.0,,32.71,$87.33,31,18,in stock,,16-10-2025,2025-07-25
+493,SKU-1007,INK CARTRIDGE,OfficeSupplies,PRINTER,WH-C,GLOBAL TRADERS,135.0,60,$50.71,111.74,107,3,low stock,7 days,03-03-2025,2025-10-08 
+494,sku 1006,notebook pack,office supplies,paper,WH-C,Urban Retail,187.0,30,54.84,82.24,137,48, Low Stock ,7,2025-06-17,01/03/2025
+495,SKU-1005, Standing Desk,Furniture,OFFICE, WH-B ,Acme Supply ,111.0,20,$3.10,5.55,25,9,Backorder,10days,Nov 09 2025,Jun 25 2025
+496,sku 1005, Standing Desk,FURNITURE, Office ,WH-C,Nexus Goods,33.0,75,$15.53,29.76,0,40,low stock,7 days,2025-04-29,2025-10-11
+497,SKU-1009,LED Monitor 24 ,Furniture , Displays ,,Acme Supply,145.0,50 ,48.78,57.72,49,74,In Stock,,Feb 06 2025,2025/11/06
+498,SKU-1003,USB-C HUB,office supplies, Accessories ,WH-B,Acme Supply ,199.0,20, 3.26 ,$4.15,43,5,In Stock,7 days,2025/07/19,30-09-2025
+499,SKU-1011,DESK LAMP,furniture,lighting,North Hub,Acme Supply ,36.0,20,37.32,53.29,48,86, Low Stock ,10,05/01/2025,2025-10-25
+500,SKU-1006, Notebook Pack,office supplies,PAPER,North Hub,Urban Retail,278.0,50 ,42.08,71.3,46,38, Low Stock ,,08/12/2025,09/19/2025
+501,SKU-1012,PHONE CHARGER,electronics ,accessories,WH-B,Nexus Goods,113.0, 30,$45.18,86.59,27,60,OUT OF STOCK,7,2025-09-20,03/07/2025
+502,SKU-1010,KEYBOARD,ELECTRONICS,ACCESSORIES,wh-a,Acme Supply ,95.0,20, 54.93 ,106.47,100,95, Low Stock ,10days,Jul 26 2025,01/15/2026
+503,SKU-1010, Keyboard,office supplies,ACCESSORIES,WH-C,Acme Supply ,102.0,30,6.82,16.91,0,34,OUT OF STOCK,10,02/15/2025,Jan 19 2026
+504,SKU-1010, Keyboard,office supplies,accessories,wh-a,Nexus Goods,2.0,60,0.94,1.28,40,13, Low Stock ,,2025-09-22,14-02-2025
+505,SKU-1011, Desk Lamp,Furniture ,lighting,south hub,Acme Supply ,170.0,50 ,72.67,150.7,45,52, Low Stock ,,05/08/2025,2025-03-09
+506,SKU-1007,INK CARTRIDGE,OfficeSupplies,Printer,WH-B,Prime Office,0.0,50 ,37.6,81.25,28,10,OUT OF STOCK,7,Oct 26 2025,2025/04/19
+507,SKU-1004,OFFICE CHAIR,electronics ,Office,south hub,Global Traders,0.0,,66.01,86.74,0,7, Low Stock ,,09/01/2025,Feb 26 2025
+508,SKU-1009,LED Monitor 24 ,,Displays,south hub,Prime Office,116.0,75,$39.83,87.12,63,46,in stock,7 days,2026-01-05,Aug 25 2025
+509,SKU-1004,OFFICE CHAIR,Furniture,office,WH-C,Prime Office,44.0,20,$49.46,N/A,60,0,in stock,10days,2025/12/23,Oct 03 2025
+510,SKU-1005, Standing Desk,electronics ,Office,wh-a,GLOBAL TRADERS,244.0,75, 27.31 ,36.05,86,0, Low Stock ,7,2025-02-14 ,Feb 25 2025
+511,SKU-1005, Standing Desk  ,,OFFICE,south hub,Acme Supply ,21.0,50,22.73,36.85,29,74,In Stock,7,2025-05-31 ,2025-07-14 
+512,SKU-1010,Keyboard,, Accessories ,North Hub,Acme Supply,0.0,20,37.52,93.99,18,59,in stock,5,2025-03-17,2025-02-14 
+513,SKU-1007,ink cartridge,Office Supplies,printer, WH-B ,Acme Supply,133.0,60,23.24,50.72,131,42,OUT OF STOCK,7 days,Jan 15 2025,Dec 05 2025
+514,SKU-1001,Laptop  Pro  15,Electronics,Computers,North Hub,Urban Retail,204.0,50,7.74,13.52,49,46,In Stock,14,14-05-2025,Apr 07 2025
+515,SKU-1005,Standing Desk,Furniture,Office,wh-a,Prime Office,128.0,30,27.44,$52.66,24,0,In Stock,5,Jun 08 2025,2025-05-04 
+516,SKU-1012, Phone Charger  ,Electronics,Accessories,wh-a,Acme Supply ,71.0,75,$16.01,$38.00,44,69,low stock,7,Jan 12 2026,2025-10-29
+517,SKU-1008,Water  Bottle,Lifestyle,TRAVEL,south hub,Prime Office,295.0,30,$45.06,117.91,89,63, Low Stock ,7 days,23-02-2025,2025-04-23
+518,SKU-1006, Notebook Pack,OfficeSupplies,paper,WH-C,GLOBAL TRADERS,176.0,20,46.29,63.8,44,34,OUT OF STOCK,7,Jun 24 2025,2025-12-02 
+519,SKU-1004,Office Chair,Furniture,office,wh-a,Global Traders,144.0,30,70.57,146.25,81,92,in-stock,3,05/31/2025,2025-09-05
+520,SKU-1003, USB-C Hub,electronics , Accessories ,south hub,Prime Office,14.0,,$39.99,88.8,68,60,in-stock,,2025-04-04,30-05-2025
+521,SKU-1011,desk lamp,Furniture,lighting,North Hub,Global Traders,9.0,20,2.14,N/A,0,32,in stock,10,2025/08/01,08-09-2025
+522,SKU-1002,wireless mouse,Furniture , Accessories ,south hub,Global Traders,306.0,75, 39.15 ,97.64,12,54,In Stock,,2025-08-09,2025-08-23
+523,SKU-1001, laptop pro 15  ,Electronics,computers,wh-a,Nexus Goods,95.0,60,38.26,75.46,38,5,In Stock,10,01-04-2025,2025-07-01 
+524,SKU-1011,desk lamp,Furniture,Lighting,south hub,Nexus Goods,76.0,75,49.18,$63.48,65,81, Low Stock ,7 days,31-01-2025,2025-08-19 
+525,SKU-1002,Wireless Mouse ,ELECTRONICS,Accessories, WH-B ,Prime Office,,, 55.98 ,$107.32,57,50,Backorder,7,22-05-2025,Jan 25 2026
+526,SKU-1009,led monitor 24,electronics,displays,WH-C,GLOBAL TRADERS,220.0,50 ,32.55,39.5,64,64,in-stock,14,2025-08-14,2025/04/29
+527,SKU-1008,water bottle,LIFESTYLE,Travel,WH-C,GLOBAL TRADERS,172.0,20,51.6,$130.67,100,61,in stock,3,10/23/2025,2026/01/09
+528,SKU-1007,Ink  Cartridge,Office Supplies,printer,wh-a,Acme Supply ,86.0,,84.45,217.55,54,57,OUT OF STOCK,5,03-06-2025,03-04-2025
+529,sku 1006,Notebook  Pack,electronics ,PAPER,,GLOBAL TRADERS,62.0,40,8.03,18.55,28,47,In Stock,10,21-05-2025,2025-04-30 
+530,SKU-1003,usb-c hub,ELECTRONICS,ACCESSORIES,WH-B,GLOBAL TRADERS,165.0,30,$36.24,91.84,84,75,OUT OF STOCK,3,2025-08-01 ,2025-01-31 
+531,SKU-1005,Standing Desk,Furniture ,OFFICE,south hub,Nexus Goods,201.0,30,35.81,53.86,59,39,OUT OF STOCK,,2026/01/15,01/21/2025
+532,SKU-1010,Keyboard,electronics,accessories,North Hub,GLOBAL TRADERS,53.0,20,64.3,76.72,12,44,In Stock,10,Apr 20 2025,07/29/2025
+533,SKU-1005,standing desk,FURNITURE,office,south hub,Prime Office,141.0,20,6.99,15.87,82,35,Backorder,5,2025-05-26,02/05/2026
+534,SKU-1008,Water Bottle,lifestyle,travel,wh-a,Urban Retail,141.0, 30,29.19,47.21,2,52, Low Stock ,7 days,2025-01-03 ,24-04-2025
+535,SKU-1007,ink cartridge,Office Supplies,printer, WH-B ,Nexus Goods,131.0,60,55.77,149.77,73,0,Backorder,14,2025/08/09,2025-06-07
+536,SKU-1006,Notebook Pack,OfficeSupplies,Paper,WH-A,Nexus Goods,211.0,30,$51.76,115.74,83,60,low stock,14,2025-09-29,2025/02/16
+537,SKU-1009,LED Monitor 24 ,,DISPLAYS,WH-C,Urban Retail,67.0,75,46.51,56.71,43,132,OUT OF STOCK,10days,26-05-2025,2026/02/05
+538,SKU-1008,Water  Bottle,Lifestyle, Travel ,south hub,Prime Office,104.0,,13.67,19.39,44,89,in stock,7,07-12-2025,2025/03/05
+539,SKU-1003,USB-C Hub ,ELECTRONICS, Accessories ,south hub,Global Traders,77.0,30,$13.01,29.18,107,56,In Stock,21,09-11-2025,03/31/2025
+540,SKU-1002,wireless mouse,Electronics,ACCESSORIES,south hub,GLOBAL TRADERS,83.0,50 ,50.16,83.34,24,11,low stock,10days,22-02-2025,08-01-2025
+541,sku 1009,LED  Monitor  24,electronics,displays,,Urban Retail,199.0,50 ,$25.55,66.03,75,46,Backorder,3,2025/07/08,26-03-2025
+542,SKU-1001,Laptop Pro 15,ELECTRONICS,Computers,wh-a,GLOBAL TRADERS,190.0,50,38.04,71.18,0,66,in stock,7 days,16-01-2025,07/22/2025
+543,SKU-1001, Laptop Pro 15,Electronics,computers,WH-A,GLOBAL TRADERS,85.0,75,$53.52,$133.05,,89,in stock,10,31-08-2025,2025/06/15
+544,SKU-1008,WATER BOTTLE,electronics ,travel,WH-A,Urban Retail,98.0, 30,5.29,11.44,45,61,In Stock,21,Sep 03 2025,Sep 10 2025
+545,SKU-1006,Notebook Pack,Office Supplies, Paper ,WH-A,Prime Office,96.0,60,$26.49,48.57,108,41,low stock,7,Feb 06 2025,31-01-2026
+546,SKU-1009,LED Monitor 24 ,Electronics,displays, WH-B ,Nexus Goods,207.0,60,38.8,56.89,5,18,low stock,10,07/22/2025,Nov 24 2025
+547,SKU-1005,Standing Desk,Furniture,OFFICE,WH-C,Acme Supply,98.0,50 ,$41.97,75.51,28,3,In Stock,10days,Mar 28 2025,2025-06-28 
+548,SKU-1004, Office Chair,,OFFICE,WH-B,Global Traders,42.0,50 ,25.36,$42.17,25,28,In Stock,,2025-02-22 ,12-11-2025
+549,SKU-1008,WATER BOTTLE,office supplies,Travel,south hub,Acme Supply,272.0,50,41.38,N/A,27,45,in-stock,10days,03/29/2025,2025-05-02 
+550,SKU-1007, Ink Cartridge,OFFICE SUPPLIES, Printer ,wh-a,Global Traders,249.0,60,48.72,116.2,52,5,OUT OF STOCK,10days,11/03/2025,May 20 2025
+551,SKU-1005,Standing Desk ,office supplies,OFFICE,,Prime Office,0.0, 30,28.92,65.47,52,0, Low Stock ,,07/15/2025,2025/12/21
+552,SKU-1010,Keyboard ,electronics, Accessories ,North Hub,,15.0,60,34.88,82.02,0,0, Low Stock ,7 days,2025-06-26 ,2025/04/23
+553,SKU-1010,Keyboard,,accessories,WH-B,Global Traders,118.0,40,46.92,109.03,67,76,In Stock,7 days,May 30 2025,02/20/2025
+554,SKU-1006,Notebook  Pack,Office Supplies,paper,WH-A,Global Traders,249.0,20,53.66,83.08,46,110,Backorder,3,2025-05-31 ,2025/11/22
+555,SKU-1010,KEYBOARD,electronics ,Accessories,south hub,Acme Supply,,60,54.57,83.28,27,58,OUT OF STOCK,10,02-03-2025,04/18/2025
+556,SKU-1008,Water Bottle,lifestyle, Travel ,WH-A,Nexus Goods,0.0, 30,29.17,$60.39,0,33,In Stock,10days,03/27/2025,2025-06-23
+557,SKU-1004,office chair,office supplies,office,south hub,Acme Supply,205.0,30,36.25,89.23,113,46,low stock,10days,Mar 17 2025,2025-09-02
+558,SKU-1011,DESK LAMP,Furniture,Lighting,,Acme Supply,131.0,,29.9,$43.73,75,45,in-stock,5,12/17/2025,2025-06-19
+559,SKU-1003,usb-c hub,ELECTRONICS,accessories,WH-B,Urban Retail,220.0,30, 68.29 ,140.85,69,12,Backorder,21,08/29/2025,24-06-2025
+560,SKU-1005, Standing Desk,Furniture, Office ,WH-C,Acme Supply ,169.0,50,63.2,73.18,79,55,in-stock,5,2025-05-11 ,2026/01/13
+561,SKU-1007,Ink Cartridge ,Office Supplies, Printer ,WH-B,Urban Retail,199.0,60,62.51,$153.80,0,92,in stock,10days,07/10/2025,2025/04/24
+562,sku 1003,USB-C HUB,office supplies,accessories,WH-A,Acme Supply,186.0,50,45.79,66.45,37,53,in-stock,10days,2025/05/20,2025-12-30
+563,SKU-1011,Desk Lamp ,electronics ,LIGHTING,North Hub,Prime Office,173.0,20,6.46,8.35,83,48, Low Stock ,5,2025/10/27,Apr 23 2025
+564,SKU-1001,Laptop Pro 15 ,,COMPUTERS,south hub,GLOBAL TRADERS,242.0,50,49.73,82.04,50,48,low stock,21,2025-10-27 ,2025-08-22 
+565,SKU-1011,Desk  Lamp,FURNITURE,lighting, WH-B ,Acme Supply,176.0,20,39.15,67.09,76,25,In Stock,7 days,Jul 03 2025,03/01/2025
+566,SKU-1002,WIRELESS MOUSE,ELECTRONICS,ACCESSORIES,WH-C,GLOBAL TRADERS,,50,24.75,63.55,7,23,OUT OF STOCK,10,11-12-2025,2025-12-18 
+567,SKU-1008,water bottle,LIFESTYLE,travel,wh-a,Acme Supply ,153.0,50,3.55,7.27,,68,in stock,10,2025-08-27 ,04-02-2026
+568,SKU-1003, USB-C Hub,electronics, Accessories , WH-B ,Nexus Goods,82.0,50,36.0,$70.03,13,15,low stock,7,2025-08-03,Sep 18 2025
+569,SKU-1009,LED  Monitor  24,Electronics, Displays ,WH-C,,100.0,75,68.84,91.28,72,0, Low Stock ,5,2025-05-01 ,2025-08-31 
+570,SKU-1011,Desk  Lamp,furniture, Lighting ,south hub,Prime Office,160.0,50,54.65,142.67,81,10,OUT OF STOCK,5,26-12-2025,2025/05/12
+571,SKU-1005,Standing  Desk,Furniture,OFFICE,wh-a,Prime Office,119.0,60,78.68,159.06,24,56,low stock,10,01/07/2025,2025/06/26
+572,SKU-1002,WIRELESS MOUSE,electronics, Accessories ,WH-B,Prime Office,64.0,20,$10.78,17.58,41,77, Low Stock ,14,27-02-2025,2025-09-26
+573,SKU-1004, Office Chair,electronics , Office ,south hub,,217.0,50 ,$18.58,$21.96,40,20,in stock,21,Dec 25 2025,Nov 14 2025
+574,SKU-1009,LED Monitor 24,Electronics,Displays,WH-B,Global Traders,,40,$48.34,61.72,111,91,OUT OF STOCK,21,2025/01/17,2025/04/19
+575,SKU-1011,Desk  Lamp,Furniture ,Lighting,south hub,Global Traders,87.0,50 ,62.81,84.64,95,36,in-stock,10days,2025-09-01,2026-01-17
+576,SKU-1005, Standing  Desk  ,Furniture ,Office,wh-a,,,,28.93,77.84,65,101,in-stock,7 days,Sep 26 2025,2025-05-13
+577,SKU-1002,Wireless  Mouse,Electronics,ACCESSORIES,WH-B,Acme Supply,51.0,60,12.47,19.51,87,48, Low Stock ,10days,2025-05-09,Sep 15 2025
+578,SKU-1007,INK CARTRIDGE,OFFICE SUPPLIES,Printer,south hub,Global Traders,0.0, 30,16.15,21.6,28,28,in-stock,7 days,2025-12-22 ,07/10/2025
+579,SKU-1001,Laptop Pro 15,ELECTRONICS,COMPUTERS,wh-a,Global Traders,151.0,75,56.34,119.72,51,51,low stock,21,2025-02-27,2025-11-19
+580,SKU-1004,office chair,furniture,Office,wh-a,Global Traders,66.0,75, 56.91 ,87.69,104,39,in-stock,21,11-03-2025,2025/08/11
+581,SKU-1006,NOTEBOOK PACK,electronics ,paper,south hub,Acme Supply ,66.0,40, 77.97 ,$187.15,90,20,low stock,21,2026-01-01 ,2026-01-14
+582,SKU-1004,Office Chair ,Furniture , Office ,south hub,Global Traders,0.0,60, 30.68 ,65.39,99,31,low stock,21,2025-03-25 ,18-03-2025
+583,SKU-1011,Desk Lamp,Furniture, Lighting ,,GLOBAL TRADERS,106.0,50, 26.74 ,55.18,80,89,Backorder,3,2025-06-08 ,2025-06-23 
+584,SKU-1002,Wireless  Mouse,ELECTRONICS,ACCESSORIES,wh-a,GLOBAL TRADERS,25.0,40,30.86,$64.03,50,28,in-stock,14,2025-02-18 ,04-05-2025
+585,SKU-1012, Phone Charger,,ACCESSORIES,North Hub,Urban Retail,30.0,75,53.07,103.12,63,69,In Stock,,28-11-2025,2025/06/20
+586,SKU-1005,Standing Desk ,Furniture , Office , WH-B ,Nexus Goods,247.0,,29.38,36.3,76,35,in-stock,7 days,2025-09-04,03/01/2025
+587,sku 1001,LAPTOP PRO 15,ELECTRONICS,Computers,WH-C,Urban Retail,119.0,40, 43.37 ,116.22,52,2,in stock,3,10-04-2025,2025/12/20
+588,SKU-1001, Laptop Pro 15,Electronics, Computers ,WH-B,Acme Supply ,247.0,,39.76,58.17,17,0,low stock,10,22-12-2025,07-01-2026
+589,SKU-1007,Ink Cartridge,office supplies,printer,WH-C,Acme Supply,125.0,50,49.83,66.78,93,81,in-stock,7 days,2025/12/25,06/28/2025
+590,SKU-1001,Laptop  Pro  15,electronics ,computers,WH-B,Prime Office,96.0,,$49.68,$63.22,4,52,Backorder,5,03/09/2025,2025/09/01
+591,SKU-1004, Office Chair,,office,North Hub,GLOBAL TRADERS,200.0, 30,24.55,66.03,52,50,OUT OF STOCK,3,10/19/2025,2025-05-18 
+592,SKU-1006,notebook pack,OFFICE SUPPLIES, Paper ,wh-a,Nexus Goods,138.0,50,66.6,111.87,20,87,in stock,21,Jan 01 2026,2026-01-28 
+593,SKU-1006,NOTEBOOK PACK,,paper,WH-A,Urban Retail,27.0,30,23.42,N/A,30,45,in stock,10,2025-07-21 ,13-11-2025
+594,SKU-1001,Laptop  Pro  15,electronics , Computers , WH-B ,GLOBAL TRADERS,87.0,,$46.45,84.03,58,113,OUT OF STOCK,10days,12-04-2025,2025/08/28
+595,SKU-1011,desk lamp,furniture, Lighting ,WH-C,Prime Office,158.0,40,31.73,$62.53,71,65,in stock,14,2025-10-01,06/10/2025
+596,SKU-1010,Keyboard ,office supplies,ACCESSORIES,North Hub,Prime Office,111.0, 30, 14.5 ,22.69,29,53,In Stock,7 days,2025-06-28,2025-12-13 
+597,SKU-1006, Notebook Pack,office supplies,Paper,WH-B,Urban Retail,, 30,46.44,108.6,55,64, Low Stock ,10,26-10-2025,2025/05/11
+598,SKU-1002,Wireless Mouse,electronics,Accessories, WH-B ,Global Traders,87.0,75,42.0,58.87,107,81,Backorder,10days,06-12-2025,Mar 26 2025
+599,SKU-1007,ink cartridge,OfficeSupplies,printer,WH-C,Acme Supply ,235.0,75,29.37,66.52,65,17,In Stock,10,Jul 07 2025,2025-03-24 
+600,SKU-1010,KEYBOARD,Electronics,accessories, WH-B ,Acme Supply,200.0,20, 28.26 ,33.07,11,32,in stock,3,2025-03-18 ,2025-02-10
+601,sku 1009,LED Monitor 24,electronics ,DISPLAYS,south hub,Prime Office,147.0,30,7.45,17.59,8,77,in stock,7 days,Jan 15 2026,2025/12/16
+602,SKU-1001,Laptop Pro 15,Electronics,computers, WH-B ,GLOBAL TRADERS,134.0,40,35.82,50.78,1,95, Low Stock ,14,Feb 05 2025,May 25 2025
+603,SKU-1008,Water Bottle ,,TRAVEL,wh-a,Urban Retail,209.0,, 50.77 ,132.11,19,64,in stock,10days,04/18/2025,2025/01/13
+604,SKU-1006,Notebook Pack,,paper,wh-a,Global Traders,218.0,75,30.15,60.2,49,33,in-stock,7 days,08/30/2025,2025-11-13 
+605,SKU-1006, Notebook Pack,electronics ,paper,WH-B,Urban Retail,174.0,50 ,31.96,65.25,46,3,in stock,10days,24-06-2025,Aug 28 2025
+606,SKU-1008,Water Bottle ,office supplies,TRAVEL,WH-C,Global Traders,0.0, 30,55.42,85.94,113,73,In Stock,7,2025-12-13 ,2025-07-17
+607,SKU-1002,wireless mouse,Electronics,ACCESSORIES,North Hub,Global Traders,240.0,50,25.85,$49.90,56,58,OUT OF STOCK,10days,20-01-2025,2025/05/17
+608,SKU-1011,Desk Lamp ,Furniture, Lighting ,south hub,Nexus Goods,113.0,20,$70.02,154.57,11,30,Backorder,3,Dec 03 2025,2025-05-10
+609,SKU-1008,water bottle,Furniture , Travel ,south hub,GLOBAL TRADERS,98.0,30, 22.44 ,27.4,87,0,low stock,10,2025-06-03,27-03-2025
+610,SKU-1006, Notebook Pack  ,Furniture ,Paper, WH-B ,Global Traders,217.0,20,54.68,119.73,68,89,in stock,10,05/04/2025,04-06-2025
+611,SKU-1007,Ink Cartridge ,,Printer,wh-a,Nexus Goods,314.0,50 ,40.29,$91.25,83,59,low stock,10days,10/12/2025,2025-01-07 
+612,SKU-1005,Standing  Desk,Furniture ,office,,Nexus Goods,168.0,20,26.61,54.59,32,65,OUT OF STOCK,21,2025-10-11,2025/08/03
+613,SKU-1007,Ink  Cartridge,,Printer,WH-C,Prime Office,85.0, 30,55.43,139.73,86,34,low stock,,2025-08-13 ,2025/12/15
+614,SKU-1003,USB-C HUB,Electronics, Accessories ,WH-B,Global Traders,156.0,50, 38.46 ,84.09,53,81,low stock,7 days,2025/13/05,2025-10-20 
+615,SKU-1002,wireless mouse,ELECTRONICS,ACCESSORIES,WH-A,Global Traders,131.0, 30,41.62,108.02,0,65,In Stock,10days,2025/13/05,May 01 2025
+616,SKU-1002,WIRELESS MOUSE,Electronics,ACCESSORIES,wh-a,Prime Office,12.0,30,29.27,$41.99,114,101,in-stock,10,2025-11-28,2025/10/23
+617,SKU-1012,PHONE CHARGER,electronics ,Accessories,wh-a,Acme Supply ,96.0,,11.91,24.18,,36,low stock,3,2025-03-26 ,2025-09-01
+618,SKU-1007,Ink Cartridge ,OfficeSupplies,printer,WH-A,Acme Supply,155.0,40,$10.16,$26.84,97,94,in stock,21,2025/02/17,2025/11/21
+619,SKU-1005,Standing Desk,, Office ,south hub,Acme Supply ,12.0,,21.66,50.77,34,70,OUT OF STOCK,10,Dec 01 2025,2025-11-05 
+620,SKU-1010,Keyboard,,accessories,WH-A,Urban Retail,0.0,,41.25,95.71,50,24,in stock,3,2025/06/30,2026-01-04 
+621,SKU-1011, Desk Lamp,Furniture,LIGHTING,WH-C,Nexus Goods,184.0,50, 1.85 ,3.85,10,24,OUT OF STOCK,5,2025/11/03,2025-03-18 
+622,SKU-1001, Laptop Pro 15,,COMPUTERS, WH-B ,GLOBAL TRADERS,185.0,30,30.18,$55.54,29,62, Low Stock ,10,Apr 19 2025,07/03/2025
+623,SKU-1012,Phone Charger ,, Accessories ,south hub,Nexus Goods,90.0,50, 24.29 ,$64.87,48,58,in-stock,14,19-08-2025,21-09-2025
+624,SKU-1011,Desk  Lamp,FURNITURE,LIGHTING, WH-B ,Acme Supply,344.0,,15.49,30.25,68,43,in-stock,7,2025-06-25 ,03-08-2025
+625,SKU-1007,Ink Cartridge,OFFICE SUPPLIES,printer,WH-A,Acme Supply ,108.0, 30,67.68,$93.13,86,68,Backorder,21,03/21/2025,2025/06/12
+626,SKU-1004,OFFICE CHAIR,office supplies,OFFICE,WH-B,Nexus Goods,93.0, 30,20.5,24.44,69,40, Low Stock ,7 days,2025-03-16 ,2025-09-06
+627,sku 1012,phone charger,, Accessories ,WH-C,Nexus Goods,84.0,,50.91,92.43,17,27,In Stock,14,2025/12/30,May 18 2025
+628,SKU-1010,KEYBOARD,electronics ,Accessories, WH-B ,Nexus Goods,193.0, 30, 35.94 ,53.74,82,23,low stock,10,Jul 08 2025,18-01-2025
+629,SKU-1003, USB-C Hub,Furniture ,Accessories,WH-A,Acme Supply,186.0,40,23.46,45.18,107,72,In Stock,7,2025/11/01,31-01-2026
+630,SKU-1003, USB-C Hub,electronics,Accessories,WH-C,Global Traders,167.0,, 68.4 ,$179.38,72,30,OUT OF STOCK,,Aug 01 2025,23-01-2025
+631,SKU-1004, Office Chair,Furniture,office,WH-C,Acme Supply ,255.0,40,44.72,98.21,102,53,low stock,21,08-02-2025,28-11-2025
+632,SKU-1004,office chair,Furniture ,OFFICE, WH-B ,Urban Retail,224.0,75,20.6,53.99,15,7,in stock,,29-05-2025,09/10/2025
+633,SKU-1002,Wireless  Mouse,electronics ,accessories,WH-B,Nexus Goods,192.0,20,1.3,1.75,0,6,in stock,10,08/27/2025,2025-07-05
+634,sku 1007, Ink Cartridge,office supplies,printer,WH-A,Acme Supply,150.0,30,46.76,101.96,31,73,low stock,10days,27-02-2025,2025-06-28 
+635,SKU-1001,Laptop Pro 15 ,Electronics,COMPUTERS,wh-a,Nexus Goods,157.0,60,$62.26,143.95,93,29,low stock,7 days,2025/04/13,02-02-2025
+636,SKU-1004,Office  Chair,electronics ,OFFICE,WH-C,Nexus Goods,148.0,75,$34.85,62.07,76,55, Low Stock ,,2025-01-11,2025/09/30
+637,SKU-1005,STANDING DESK,office supplies,Office,WH-A,Urban Retail,134.0,30,52.4,N/A,62,71, Low Stock ,10,Jan 02 2025,2026-01-11 
+638,SKU-1007,INK CARTRIDGE,office supplies,PRINTER,WH-C,Urban Retail,135.0,50 ,$35.09,$71.97,92,78,In Stock,10,28-07-2025,2025/04/17
+639,sku 1007,Ink Cartridge ,OfficeSupplies, Printer , WH-B ,Urban Retail,232.0,60, 50.85 ,82.34,53,55,low stock,5,03/08/2025,27-08-2025
+640,SKU-1002,Wireless  Mouse,Electronics,accessories,wh-a,Prime Office,145.0,75,3.19,$3.83,21,95,low stock,10,2025/04/24,Jul 21 2025
+641,SKU-1009,LED Monitor 24 ,electronics ,displays,WH-A,Urban Retail,128.0,,$18.64,43.52,56,54,In Stock,7,2025/01/05,31-01-2026
+642,SKU-1001,Laptop Pro 15 ,electronics,computers,WH-A,GLOBAL TRADERS,,75,$83.68,187.14,100,74,low stock,7,2025/04/07,2025/08/21
+643,SKU-1006,Notebook Pack,OfficeSupplies, Paper ,wh-a,Prime Office,117.0,50 ,47.86,$77.88,90,64,Backorder,5,03/13/2025,2025-07-31 
+644,SKU-1002,Wireless  Mouse,Electronics, Accessories , WH-B ,Prime Office,79.0,40,42.0,78.57,65,58,in stock,7 days,2025/11/16,07/09/2025
+645,SKU-1003,USB-C Hub ,electronics,accessories, WH-B ,Global Traders,49.0,60, 43.38 ,$70.63,60,56,In Stock,,2025-10-25,2025-03-05
+646,SKU-1005,Standing Desk,Furniture,OFFICE,wh-a,Acme Supply ,148.0,60,9.34,20.16,90,71, Low Stock ,21,Mar 02 2025,2025/07/17
+647,SKU-1003,USB-C  Hub,office supplies, Accessories , WH-B ,Prime Office,24.0,30,36.04,84.43,30,35,low stock,10,06-10-2025,Oct 07 2025
+648,SKU-1004, Office Chair,office supplies,Office,wh-a,Prime Office,211.0,50 ,48.39,100.25,128,51,Backorder,14,04/20/2025,2025/08/23
+649,SKU-1001,Laptop  Pro  15,Furniture ,computers,WH-C,GLOBAL TRADERS,41.0,40,39.92,82.41,0,102,in stock,10days,18-08-2025,02/15/2025
+650,SKU-1004,Office Chair,office supplies,office,WH-C,Nexus Goods,150.0,40,46.33,121.06,64,22,OUT OF STOCK,10,01/30/2025,02-02-2025
+651,SKU-1012,PHONE CHARGER,Electronics,ACCESSORIES, WH-B ,Acme Supply ,119.0, 30,21.57,25.08,,57,In Stock,3,Apr 30 2025,2026-01-17
+652,SKU-1007,Ink Cartridge,OfficeSupplies,Printer,south hub,Nexus Goods,31.0,,69.62,$114.48,21,72,Backorder,14,19-01-2025,2025/12/23
+653,SKU-1002,Wireless Mouse ,electronics, Accessories ,North Hub,Urban Retail,75.0,50 , 11.84 ,29.87,71,52,In Stock,7,01/14/2026,12/05/2025
+654,SKU-1006, Notebook Pack,,Paper,south hub,Acme Supply,107.0,20,$35.10,$60.62,35,59,OUT OF STOCK,10days,2025-01-24 ,2025-03-01 
+655,SKU-1003,USB-C Hub ,electronics,Accessories,North Hub,Global Traders,85.0,20,$36.38,$65.71,95,6,In Stock,10,Nov 28 2025,11/21/2025
+656,SKU-1005,Standing  Desk,Furniture,OFFICE,North Hub,Acme Supply ,77.0,40,22.28,30.06,28,5, Low Stock ,10,Jan 07 2026,12/21/2025
+657,sku 1006, Notebook Pack,electronics ,PAPER,WH-C,Urban Retail,100.0,50,$38.53,$73.47,51,0,In Stock,10days,2025/06/01,2025/05/21
+658,SKU-1007,Ink Cartridge ,OfficeSupplies, Printer ,wh-a,Acme Supply,175.0,40,49.37,88.95,58,15,in-stock,10days,02-04-2025,2025/05/08
+659,SKU-1001, Laptop Pro 15,electronics ,COMPUTERS,WH-C,Nexus Goods,52.0, 30,73.97,90.84,115,59,In Stock,10days,2025-03-17,02-07-2025
+660,SKU-1012,phone charger,ELECTRONICS,accessories,WH-C,Prime Office,,30,$60.24,88.12,61,95,In Stock,10days,Oct 31 2025,14-09-2025
+661,SKU-1003, USB-C HUB  ,electronics,accessories,WH-C,GLOBAL TRADERS,74.0,75,44.42,97.18,47,67,in stock,3,2025-05-05,12/05/2025
+662,SKU-1005,STANDING DESK,FURNITURE,OFFICE,North Hub,Prime Office,69.0,40,53.33,110.09,41,18,in stock,14,2025-01-07,14-07-2025
+663,SKU-1012,Phone  Charger,Electronics,ACCESSORIES,wh-a,GLOBAL TRADERS,165.0, 30,$39.73,94.08,,43,Backorder,3,08-01-2026,17-02-2025
+664,SKU-1005,Standing Desk ,office supplies, Office ,North Hub,Urban Retail,,75, 38.75 ,101.36,126,25,low stock,7 days,2025-02-27,01/02/2026
+665,SKU-1011,Desk Lamp ,Furniture ,Lighting,North Hub,Prime Office,118.0,,1.25,2.44,4,27,In Stock,10days,2025/01/21,2025/11/14
+666,SKU-1009,LED  Monitor  24,Electronics,Displays,WH-C,Urban Retail,109.0,,$31.08,48.17,77,66,in-stock,7,2025/03/04,05/30/2025
+667,SKU-1012,phone charger,,Accessories,WH-B,Acme Supply ,200.0,30,$31.74,N/A,72,23,in-stock,14,25-12-2025,22-01-2025
+668,SKU-1006,Notebook Pack ,,paper,south hub,Prime Office,148.0,60,44.58,91.05,37,0,OUT OF STOCK,7 days,May 22 2025,2025-09-27 
+669,SKU-1004,Office Chair,FURNITURE,OFFICE,wh-a,Global Traders,67.0,60,86.3,152.29,51,25,OUT OF STOCK,10,25-11-2025,Oct 05 2025
+670,SKU-1004,Office Chair,Furniture ,office,North Hub,GLOBAL TRADERS,128.0,75,57.19,99.79,66,38,low stock,21,2025-12-16,10/20/2025
+671,SKU-1005, standing desk  ,,office,North Hub,Nexus Goods,17.0,30,$29.04,64.85,13,55,In Stock,7,2025/01/08,2025-03-08
+672,SKU-1010, Keyboard,office supplies, Accessories ,North Hub,Nexus Goods,240.0,20, 55.97 ,N/A,34,15,in-stock,3,01/08/2026,2025/11/07
+673,SKU-1012,phone charger,office supplies,Accessories,WH-A,,8.0,40,43.75,82.33,74,68,In Stock,3,2025/04/04,12/21/2025
+674,SKU-1004,Office  Chair,FURNITURE,office,,GLOBAL TRADERS,146.0,75,10.74,$17.97,0,78, Low Stock ,7,Feb 26 2025,05/14/2025
+675,sku 1009,LED MONITOR 24,Electronics,DISPLAYS,south hub,Acme Supply,52.0,50,72.69,177.54,0,11,In Stock,7,06-02-2025,29-03-2025
+676,SKU-1010,Keyboard ,Furniture ,ACCESSORIES,south hub,Acme Supply ,44.0,75,40.02,$78.66,77,28, Low Stock ,3,2025-06-22,2025-07-29
+677,SKU-1002, Wireless Mouse,electronics,ACCESSORIES,wh-a,Nexus Goods,166.0,20,8.7,15.73,36,8,In Stock,,08-03-2025,2025-09-11 
+678,SKU-1004,office chair,office supplies,OFFICE,North Hub,GLOBAL TRADERS,74.0,60,$21.83,28.03,64,147,In Stock,3,Apr 27 2025,2025-11-23
+679,sku 1004, Office Chair,Furniture,office,WH-C,Acme Supply,8.0,50,30.55,74.17,78,46,In Stock,,09/10/2025,01/06/2026
+680,SKU-1005,standing desk,Furniture, Office ,WH-B,Acme Supply,231.0,50 ,14.14,$24.31,81,20,in-stock,10,2025/11/02,04/16/2025
+681,SKU-1005,Standing Desk ,Furniture ,Office,WH-B,Nexus Goods,183.0,30,$37.90,77.33,62,26,in-stock,21,2025-11-15 ,30-07-2025
+682,SKU-1004, Office Chair,,Office,wh-a,,0.0,,$12.51,$21.26,78,36,In Stock,21,2025/11/21,2025-12-10 
+683,SKU-1002,Wireless Mouse ,,ACCESSORIES,south hub,Acme Supply ,177.0,60,8.12,$18.97,76,74,in-stock,21,2025-04-11,13-06-2025
+684,SKU-1007,Ink  Cartridge,OFFICE SUPPLIES,Printer,North Hub,Urban Retail,0.0,75,40.99,94.4,122,21,in stock,10days,01/13/2026,2025-07-20
+685,SKU-1012,phone charger,,Accessories,WH-B,Acme Supply ,198.0,,$35.43,54.62,84,32,Backorder,21,2025/07/27,17-11-2025
+686,SKU-1002,Wireless  Mouse,Furniture ,Accessories,,Global Traders,56.0,75,26.12,$34.67,41,26,Backorder,14,2025/13/05,Nov 18 2025
+687,SKU-1009,led monitor 24,Electronics,DISPLAYS,wh-a,Urban Retail,48.0,50,56.74,116.1,34,8,in-stock,10,2025-01-22 ,2025/03/20
+688,SKU-1001,LAPTOP PRO 15,Electronics,Computers,North Hub,GLOBAL TRADERS,43.0,60,44.46,68.17,0,59,In Stock,,02-10-2025,13-04-2025
+689,SKU-1007,INK CARTRIDGE,Furniture ,printer,wh-a,GLOBAL TRADERS,175.0,20,60.25,102.29,39,20, Low Stock ,3,02/18/2025,2025/07/18
+690,SKU-1009,LED Monitor 24,Electronics, Displays ,WH-B,Global Traders,132.0,40,37.58,$65.84,100,46,Backorder,7,2025-09-12 ,2025-05-23 
+691,SKU-1012,Phone  Charger,electronics,ACCESSORIES, WH-B ,Nexus Goods,85.0, 30,8.19,14.19,47,46,Backorder,7 days,08/21/2025,04-02-2025
+692,SKU-1009,LED Monitor 24,ELECTRONICS, Displays , WH-B ,Prime Office,213.0,50 ,$36.96,65.86,101,81,low stock,7,Jun 24 2025,09/23/2025
+693,SKU-1006,Notebook  Pack,office supplies,Paper,,,58.0, 30,12.1,19.75,32,37, Low Stock ,,05/28/2025,Jun 09 2025
+694,SKU-1012, Phone Charger,Electronics,accessories, WH-B ,Nexus Goods,54.0,, 48.89 ,120.5,78,81, Low Stock ,3,12-07-2025,Dec 06 2025
+695,SKU-1008,Water  Bottle,lifestyle,TRAVEL, WH-B ,GLOBAL TRADERS,142.0, 30,26.2,46.53,69,17,In Stock,10,2025/13/05,2025/05/28
+696,SKU-1003,USB-C Hub ,Furniture ,accessories, WH-B ,Global Traders,131.0,20,19.75,$34.08,,0,OUT OF STOCK,10,19-09-2025,20-08-2025
+697,SKU-1012,phone charger,,ACCESSORIES, WH-B ,Acme Supply ,187.0,75,52.63,127.42,53,55,In Stock,7,2025/05/09,14-06-2025
+698,SKU-1008,Water  Bottle,electronics ,Travel,North Hub,Acme Supply,136.0,75,60.87,87.38,112,45,in stock,21,03/11/2025,2025-06-16 
+699,SKU-1004,Office Chair ,furniture, Office ,wh-a,Global Traders,250.0,75,22.14,32.59,69,58,Backorder,10,2025/06/10,Sep 20 2025
+700,SKU-1010, Keyboard,Electronics,Accessories,south hub,Urban Retail,19.0,,41.55,111.61,31,68,In Stock,10days,2025-06-12,Sep 18 2025
+596,SKU-1010,Keyboard ,office supplies,ACCESSORIES,North Hub,Prime Office,111.0, 30, 14.5 ,22.69,29,53,In Stock,7 days,2025-06-28,2025-12-13 
+116,SKU-1011,DESK LAMP,FURNITURE,lighting,WH-B,GLOBAL TRADERS,120.0,,28.1,69.19,7,16,In Stock,,2025-03-07,09/08/2025
+425,SKU-1001, LAPTOP PRO 15  ,Electronics,Computers,WH-B,Nexus Goods,30.0,60,46.66,81.54,47,75, Low Stock ,10days,2025/10/20,02/16/2025
+139,SKU-1007,Ink  Cartridge,office supplies,PRINTER,wh-a,Acme Supply ,125.0, 30,$18.38,27.18,15,63,In Stock,5,2025/01/14,2025-02-25 
+237,SKU-1012,Phone  Charger,ELECTRONICS,ACCESSORIES,WH-B,Global Traders,208.0,30,49.73,113.39,70,41,Backorder,5,06/25/2025,08-11-2025
+58,SKU-1001,Laptop Pro 15,ELECTRONICS,Computers,wh-a,Global Traders,116.0,30,49.37,$64.94,50,29,In Stock,3,Mar 24 2025,26-06-2025
+236,SKU-1012,Phone Charger,ELECTRONICS,ACCESSORIES,WH-B,GLOBAL TRADERS,220.0, 30,55.3,145.74,92,77,in-stock,14,2025-01-24,2026/01/19
+384,SKU-1012,Phone  Charger,,Accessories,North Hub,Global Traders,109.0,,47.63,$62.94,1,77,low stock,5,2025-08-02,Aug 25 2025
+286,SKU-1002, Wireless Mouse,office supplies,Accessories,WH-C,Acme Supply ,220.0,50 ,33.13,$67.90,88,15,in stock,5,2025-01-07 ,2025/07/16
+554,SKU-1006,Notebook  Pack,Office Supplies,paper,WH-A,Global Traders,249.0,20,53.66,83.08,46,110,Backorder,3,2025-05-31 ,2025/11/22
+272,SKU-1007, Ink Cartridge,OFFICE SUPPLIES,PRINTER,WH-B,Acme Supply ,71.0,20,33.93,39.72,43,0,in-stock,10,2025/13/05,2025-09-07 
+128,sku 1004,Office Chair,furniture,OFFICE, WH-B ,Acme Supply,225.0, 30,38.53,45.58,24,0,In Stock,10days,2025/10/25,08/14/2025
+371,SKU-1008,Water Bottle,Lifestyle, Travel , WH-B ,Acme Supply ,6.0,50,23.79,N/A,49,0, Low Stock ,10,22-05-2025,Jan 27 2025
+221,SKU-1012, Phone Charger,Electronics,ACCESSORIES,North Hub,Global Traders,73.0,20,58.98,87.85,70,53,Backorder,5,2025/13/05,Aug 10 2025
+141,SKU-1006, Notebook  Pack  ,Office Supplies,Paper, WH-B ,Prime Office,205.0,20,$21.68,51.14,48,2,low stock,14,13-08-2025,04/04/2025
+579,SKU-1001,Laptop Pro 15,ELECTRONICS,COMPUTERS,wh-a,Global Traders,151.0,75,56.34,119.72,51,51,low stock,21,2025-02-27,2025-11-19
+321,SKU-1002,Wireless  Mouse,Electronics,ACCESSORIES,WH-C,Urban Retail,215.0,50 ,58.26,$125.97,66,59,Backorder,5,2025-07-02,2026-02-05
+210,SKU-1011,Desk  Lamp,,lighting,south hub,Global Traders,199.0, 30,12.99,N/A,56,93,low stock,5,2025-03-12,2025-01-07
+633,SKU-1002,Wireless  Mouse,electronics ,accessories,WH-B,Nexus Goods,192.0,20,1.3,1.75,0,6,in stock,10,08/27/2025,2025-07-05
+636,SKU-1004,Office  Chair,electronics ,OFFICE,WH-C,Nexus Goods,148.0,75,$34.85,62.07,76,55, Low Stock ,,2025-01-11,2025/09/30
+393,SKU-1006,Notebook Pack ,OfficeSupplies,PAPER,North Hub,Urban Retail,186.0,40,58.26,133.36,0,95, Low Stock ,,2025-12-10,Jul 24 2025
+665,SKU-1011,Desk Lamp ,Furniture ,Lighting,North Hub,Prime Office,118.0,,1.25,2.44,4,27,In Stock,10days,2025/01/21,2025/11/14
+10,SKU-1004,OFFICE CHAIR,Furniture,OFFICE, WH-B ,Acme Supply,23.0,,64.24,122.94,116,35,OUT OF STOCK,10days,10-01-2026,2025-01-15
+61,SKU-1008,WATER BOTTLE,LIFESTYLE,TRAVEL,WH-C,Urban Retail,109.0,30,3.0,5.74,99,45,in-stock,,2025-04-05 ,2025-09-11
+75,SKU-1002,Wireless Mouse,office supplies, Accessories ,south hub,Global Traders,267.0,75, 35.17 ,50.93,113,26,Backorder,5,01/01/2026,2025/06/03
+700,SKU-1010, Keyboard,Electronics,Accessories,south hub,Urban Retail,19.0,,41.55,111.61,31,68,In Stock,10days,2025-06-12,Sep 18 2025
+424,SKU-1009, LED Monitor 24,electronics ,Displays,wh-a,Urban Retail,201.0,20,23.99,54.29,102,74,Backorder,21,25-06-2025,20-10-2025
+474,SKU-1007, Ink Cartridge,, Printer ,WH-C,Prime Office,130.0,50 , 28.72 ,41.61,12,53,Backorder,3,Jun 11 2025,2025-07-06
+14,SKU-1011,desk lamp,electronics ,Lighting,south hub,Acme Supply,128.0,,40.05,79.0,50,35,In Stock,10,2025-09-05,2026/02/02
+552,SKU-1010,Keyboard ,electronics, Accessories ,North Hub,,15.0,60,34.88,82.02,0,0, Low Stock ,7 days,2025-06-26 ,2025/04/23
